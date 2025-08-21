@@ -1,0 +1,2424 @@
+=====Model edges:  [('A2', 'M'), ('A2', 'X3'), ('M', 'X4'), ('X3', 'Y'), ('Y', 'X2'), ('X2', 'A1'), ('X2', 'X1')] =====
+fairness_score_baseline:  0.27300841434339373
+----Processing edge addition of:  X3 and A1 ----
+Old structure score before fairness:  -16.93467287048403
+fairness_score_baseline:  0.27300841434339373
+fairness_score_new:  0.27300841434339373
+Old structure score after fairness:  -16.93467287048403
+New structure score before fairness:  -33.86934574096806
+New structure score after fairness:  -33.86934574096806
+Delta structure score with fairness:  -16.93467287048403
+Delta structure score without fairness:  -16.93467287048403
+----Processing edge addition of:  X3 and X2 ----
+Old structure score before fairness:  -71607.43516484766
+fairness_score_baseline:  0.27300841434339373
+fairness_score_new:  0.21008416836196708
+Old structure score after fairness:  -71607.43516484766
+New structure score before fairness:  -70413.3308139485
+New structure score after fairness:  -70413.3308139485
+Delta structure score with fairness:  1194.104350899157
+Delta structure score without fairness:  1194.104350899157
+----Processing edge addition of:  X1 and M ----
+Old structure score before fairness:  -79851.71694365394
+fairness_score_baseline:  0.27300841434339373
+fairness_score_new:  0.2739282892797671
+Old structure score after fairness:  -79851.71694365394
+New structure score before fairness:  -79884.00921503373
+New structure score after fairness:  -79884.00921503373
+Delta structure score with fairness:  -32.29227137978887
+Delta structure score without fairness:  -32.29227137978887
+----Processing edge addition of:  Y and M ----
+Old structure score before fairness:  -79851.71694365394
+fairness_score_baseline:  0.27300841434339373
+fairness_score_new:  0.24664835526173723
+Old structure score after fairness:  -79851.71694365394
+New structure score before fairness:  -78025.80362843472
+New structure score after fairness:  -78025.80362843472
+Delta structure score with fairness:  1825.9133152192226
+Delta structure score without fairness:  1825.9133152192226
+----Processing edge addition of:  A1 and X4 ----
+Old structure score before fairness:  -72476.7885040607
+fairness_score_baseline:  0.27300841434339373
+fairness_score_new:  0.27013278918435846
+Old structure score after fairness:  -72476.7885040607
+New structure score before fairness:  -72654.68696386323
+New structure score after fairness:  -72654.68696386323
+Delta structure score with fairness:  -177.8984598025272
+Delta structure score without fairness:  -177.8984598025272
+----Processing edge addition of:  Y and X4 ----
+Old structure score before fairness:  -72476.7885040607
+fairness_score_baseline:  0.27300841434339373
+fairness_score_new:  0.2653557704097407
+Old structure score after fairness:  -72476.7885040607
+New structure score before fairness:  -72199.97423877532
+New structure score after fairness:  -72199.97423877532
+Delta structure score with fairness:  276.8142652853858
+Delta structure score without fairness:  276.8142652853858
+----Processing edge addition of:  X2 and X4 ----
+Old structure score before fairness:  -72476.7885040607
+fairness_score_baseline:  0.27300841434339373
+fairness_score_new:  0.27013278918435846
+Old structure score after fairness:  -72476.7885040607
+New structure score before fairness:  -72832.94532408939
+New structure score after fairness:  -72832.94532408939
+Delta structure score with fairness:  -356.1568200286856
+Delta structure score without fairness:  -356.1568200286856
+----Processing edge addition of:  A2 and X1 ----
+Old structure score before fairness:  -26915.360924751123
+fairness_score_baseline:  0.27300841434339373
+fairness_score_new:  0.27300841434339373
+Old structure score after fairness:  -26915.360924751123
+New structure score before fairness:  -26932.270731834622
+New structure score after fairness:  -26932.270731834622
+Delta structure score with fairness:  -16.90980708349889
+Delta structure score without fairness:  -16.90980708349889
+----Processing edge addition of:  X3 and X1 ----
+Old structure score before fairness:  -26915.360924751123
+fairness_score_baseline:  0.27300841434339373
+fairness_score_new:  0.27300841434339373
+Old structure score after fairness:  -26915.360924751123
+New structure score before fairness:  -26931.569134269943
+New structure score after fairness:  -26931.569134269943
+Delta structure score with fairness:  -16.208209518819785
+Delta structure score without fairness:  -16.208209518819785
+----Processing edge addition of:  X1 and X4 ----
+Old structure score before fairness:  -72476.7885040607
+fairness_score_baseline:  0.27300841434339373
+fairness_score_new:  0.27013278918435846
+Old structure score after fairness:  -72476.7885040607
+New structure score before fairness:  -72653.24417261919
+New structure score after fairness:  -72653.24417261919
+Delta structure score with fairness:  -176.455668558483
+Delta structure score without fairness:  -176.455668558483
+----Processing edge addition of:  X1 and A1 ----
+Old structure score before fairness:  -16.93467287048403
+fairness_score_baseline:  0.27300841434339373
+fairness_score_new:  0.27305897173867677
+Old structure score after fairness:  -16.93467287048403
+New structure score before fairness:  -33.86934574096806
+New structure score after fairness:  -33.86934574096806
+Delta structure score with fairness:  -16.93467287048403
+Delta structure score without fairness:  -16.93467287048403
+----Processing edge addition of:  X3 and X4 ----
+Old structure score before fairness:  -72476.7885040607
+fairness_score_baseline:  0.27300841434339373
+fairness_score_new:  0.2747109081575809
+Old structure score after fairness:  -72476.7885040607
+New structure score before fairness:  -71462.07479390842
+New structure score after fairness:  -71462.07479390842
+Delta structure score with fairness:  1014.7137101522821
+Delta structure score without fairness:  1014.7137101522821
+----Processing edge addition of:  Y and A1 ----
+Old structure score before fairness:  -16.93467287048403
+fairness_score_baseline:  0.27300841434339373
+fairness_score_new:  0.27305842042166373
+Old structure score after fairness:  -16.93467287048403
+New structure score before fairness:  -33.86934574096806
+New structure score after fairness:  -33.86934574096806
+Delta structure score with fairness:  -16.93467287048403
+Delta structure score without fairness:  -16.93467287048403
+----Processing edge addition of:  A2 and Y ----
+Old structure score before fairness:  -50402.46986144949
+fairness_score_baseline:  0.27300841434339373
+fairness_score_new:  0.10582836725418243
+Old structure score after fairness:  -50402.46986144949
+New structure score before fairness:  -47791.980163727814
+New structure score after fairness:  -47791.980163727814
+Delta structure score with fairness:  2610.4896977216777
+Delta structure score without fairness:  2610.4896977216777
+----Processing edge addition of:  X4 and A1 ----
+Old structure score before fairness:  -16.93467287048403
+fairness_score_baseline:  0.27300841434339373
+fairness_score_new:  0.27300841434339373
+Old structure score after fairness:  -16.93467287048403
+New structure score before fairness:  -152.41205583435624
+New structure score after fairness:  -152.41205583435624
+Delta structure score with fairness:  -135.4773829638722
+Delta structure score without fairness:  -135.4773829638722
+----Processing edge addition of:  X4 and X3 ----
+Old structure score before fairness:  -37972.404806490624
+fairness_score_baseline:  0.27300841434339373
+fairness_score_new:  0.26984496357397547
+Old structure score after fairness:  -37972.404806490624
+New structure score before fairness:  -38057.79616177801
+New structure score after fairness:  -38057.79616177801
+Delta structure score with fairness:  -85.39135528738552
+Delta structure score without fairness:  -85.39135528738552
+----Processing edge addition of:  X2 and M ----
+Old structure score before fairness:  -79851.71694365394
+fairness_score_baseline:  0.27300841434339373
+fairness_score_new:  0.2739282892797671
+Old structure score after fairness:  -79851.71694365394
+New structure score before fairness:  -79917.86460035501
+New structure score after fairness:  -79917.86460035501
+Delta structure score with fairness:  -66.14765670106863
+Delta structure score without fairness:  -66.14765670106863
+----Processing edge addition of:  A2 and A1 ----
+Old structure score before fairness:  -16.93467287048403
+fairness_score_baseline:  0.27300841434339373
+fairness_score_new:  0.27300841434339373
+Old structure score after fairness:  -16.93467287048403
+New structure score before fairness:  -33.86934574096806
+New structure score after fairness:  -33.86934574096806
+Delta structure score with fairness:  -16.93467287048403
+Delta structure score without fairness:  -16.93467287048403
+----Processing edge addition of:  M and Y ----
+Old structure score before fairness:  -50402.46986144949
+fairness_score_baseline:  0.27300841434339373
+fairness_score_new:  0.09918321953232367
+Old structure score after fairness:  -50402.46986144949
+New structure score before fairness:  -46104.482536385614
+New structure score after fairness:  -46104.482536385614
+Delta structure score with fairness:  4297.9873250638775
+Delta structure score without fairness:  4297.9873250638775
+----Processing edge addition of:  M and A1 ----
+Old structure score before fairness:  -16.93467287048403
+fairness_score_baseline:  0.27300841434339373
+fairness_score_new:  0.27305842042166373
+Old structure score after fairness:  -16.93467287048403
+New structure score before fairness:  -67.73869148193612
+New structure score after fairness:  -67.73869148193612
+Delta structure score with fairness:  -50.804018611452086
+Delta structure score without fairness:  -50.804018611452086
+----Processing edge addition of:  X3 and M ----
+Old structure score before fairness:  -79851.71694365394
+fairness_score_baseline:  0.27300841434339373
+fairness_score_new:  0.2755047771528534
+Old structure score after fairness:  -79851.71694365394
+New structure score before fairness:  -79883.78293697043
+New structure score after fairness:  -79883.78293697043
+Delta structure score with fairness:  -32.06599331648613
+Delta structure score without fairness:  -32.06599331648613
+----Processing edge addition of:  A2 and X4 ----
+Old structure score before fairness:  -72476.7885040607
+fairness_score_baseline:  0.27300841434339373
+fairness_score_new:  0.27300841434339373
+Old structure score after fairness:  -72476.7885040607
+New structure score before fairness:  -68039.95791908294
+New structure score after fairness:  -68039.95791908294
+Delta structure score with fairness:  4436.830584977768
+Delta structure score without fairness:  4436.830584977768
+----Processing edge addition of:  X4 and X2 ----
+Old structure score before fairness:  -71607.43516484766
+fairness_score_baseline:  0.27300841434339373
+fairness_score_new:  0.31318209997999136
+Old structure score after fairness:  -71607.43516484766
+New structure score before fairness:  -71256.2538632937
+New structure score after fairness:  -71256.2538632937
+Delta structure score with fairness:  351.1813015539519
+Delta structure score without fairness:  351.1813015539519
+----Processing edge addition of:  M and X1 ----
+Old structure score before fairness:  -26915.360924751123
+fairness_score_baseline:  0.27300841434339373
+fairness_score_new:  0.27300841434339373
+Old structure score after fairness:  -26915.360924751123
+New structure score before fairness:  -26963.713221363974
+New structure score after fairness:  -26963.713221363974
+Delta structure score with fairness:  -48.352296612851205
+Delta structure score without fairness:  -48.352296612851205
+----Processing edge addition of:  M and X3 ----
+Old structure score before fairness:  -37972.404806490624
+fairness_score_baseline:  0.27300841434339373
+fairness_score_new:  0.2713824717090503
+Old structure score after fairness:  -37972.404806490624
+New structure score before fairness:  -38004.47079980711
+New structure score after fairness:  -38004.47079980711
+Delta structure score with fairness:  -32.06599331648613
+Delta structure score without fairness:  -32.06599331648613
+----Processing edge addition of:  Y and X1 ----
+Old structure score before fairness:  -26915.360924751123
+fairness_score_baseline:  0.27300841434339373
+fairness_score_new:  0.3965272043795218
+Old structure score after fairness:  -26915.360924751123
+New structure score before fairness:  -25148.516845155733
+New structure score after fairness:  -25148.516845155733
+Delta structure score with fairness:  1766.8440795953902
+Delta structure score without fairness:  1766.8440795953902
+----Processing edge addition of:  A1 and X1 ----
+Old structure score before fairness:  -26915.360924751123
+fairness_score_baseline:  0.27300841434339373
+fairness_score_new:  0.27300841434339373
+Old structure score after fairness:  -26915.360924751123
+New structure score before fairness:  -26932.295597621607
+New structure score after fairness:  -26932.295597621607
+Delta structure score with fairness:  -16.934672870484064
+Delta structure score without fairness:  -16.934672870484064
+----Processing edge addition of:  X4 and Y ----
+Old structure score before fairness:  -50402.46986144949
+fairness_score_baseline:  0.27300841434339373
+fairness_score_new:  0.15628224057901874
+Old structure score after fairness:  -50402.46986144949
+New structure score before fairness:  -46098.351749831934
+New structure score after fairness:  -46098.351749831934
+Delta structure score with fairness:  4304.118111617558
+Delta structure score without fairness:  4304.118111617558
+----Processing edge addition of:  X4 and X1 ----
+Old structure score before fairness:  -26915.360924751123
+fairness_score_baseline:  0.27300841434339373
+fairness_score_new:  0.27300841434339373
+Old structure score after fairness:  -26915.360924751123
+New structure score before fairness:  -27046.938850726685
+New structure score after fairness:  -27046.938850726685
+Delta structure score with fairness:  -131.5779259755618
+Delta structure score without fairness:  -131.5779259755618
+----Processing edge addition of:  A1 and M ----
+Old structure score before fairness:  -79851.71694365394
+fairness_score_baseline:  0.27300841434339373
+fairness_score_new:  0.2739282892797671
+Old structure score after fairness:  -79851.71694365394
+New structure score before fairness:  -79884.16720983811
+New structure score after fairness:  -79884.16720983811
+Delta structure score with fairness:  -32.45026618416887
+Delta structure score without fairness:  -32.45026618416887
+----Processing edge addition of:  M and X2 ----
+Old structure score before fairness:  -71607.43516484766
+fairness_score_baseline:  0.27300841434339373
+fairness_score_new:  0.3079704414996458
+Old structure score after fairness:  -71607.43516484766
+New structure score before fairness:  -71277.67742014356
+New structure score after fairness:  -71277.67742014356
+Delta structure score with fairness:  329.7577447040967
+Delta structure score without fairness:  329.7577447040967
+----Processing edge addition of:  A2 and X2 ----
+Old structure score before fairness:  -71607.43516484766
+fairness_score_baseline:  0.27300841434339373
+fairness_score_new:  0.2823886070116751
+Old structure score after fairness:  -71607.43516484766
+New structure score before fairness:  -71548.41846564214
+New structure score after fairness:  -71548.41846564214
+Delta structure score with fairness:  59.01669920551649
+Delta structure score without fairness:  59.01669920551649
+----Processing edge removal of:  A2 and M ----
+Old structure score before fairness:  -79851.71694365394
+fairness_score_baseline:  0.27300841434339373
+fairness_score_new:  0.27300841434339373
+Old structure score after fairness:  -79851.71694365394
+New structure score before fairness:  -98233.79059190527
+New structure score after fairness:  -98233.79059190527
+Delta structure score:  -18382.07364825133
+Delta structure score without fairness:  -18382.07364825133
+----Processing edge removal of:  A2 and X3 ----
+Old structure score before fairness:  -37972.404806490624
+fairness_score_baseline:  0.27300841434339373
+fairness_score_new:  0.0002999908390739492
+Old structure score after fairness:  -37972.404806490624
+New structure score before fairness:  -54465.15078861143
+New structure score after fairness:  -54465.15078861143
+Delta structure score:  -16492.745982120803
+Delta structure score without fairness:  -16492.745982120803
+----Processing edge removal of:  M and X4 ----
+Old structure score before fairness:  -72476.7885040607
+fairness_score_baseline:  0.27300841434339373
+fairness_score_new:  0.27013278918435846
+Old structure score after fairness:  -72476.7885040607
+New structure score before fairness:  -164463.33460558578
+New structure score after fairness:  -164463.33460558578
+Delta structure score:  -91986.54610152508
+Delta structure score without fairness:  -91986.54610152508
+----Processing edge removal of:  X3 and Y ----
+Old structure score before fairness:  -50402.46986144949
+fairness_score_baseline:  0.27300841434339373
+fairness_score_new:  0.004720201243411215
+Old structure score after fairness:  -50402.46986144949
+New structure score before fairness:  -54409.87195035687
+New structure score after fairness:  -54409.87195035687
+Delta structure score:  -4007.40208890738
+Delta structure score without fairness:  -4007.40208890738
+----Processing edge removal of:  Y and X2 ----
+Old structure score before fairness:  -71607.43516484766
+fairness_score_baseline:  0.27300841434339373
+fairness_score_new:  0.6109996817681936
+Old structure score after fairness:  -71607.43516484766
+New structure score before fairness:  -80020.58262462658
+New structure score after fairness:  -80020.58262462658
+Delta structure score:  -8413.14745977892
+Delta structure score without fairness:  -8413.14745977892
+----Processing edge removal of:  X2 and A1 ----
+Old structure score before fairness:  -16.93467287048403
+fairness_score_baseline:  0.27300841434339373
+fairness_score_new:  0.44413510364943304
+Old structure score after fairness:  -16.93467287048403
+New structure score before fairness:  -55457.386935748014
+New structure score after fairness:  -55457.386935748014
+Delta structure score:  -55440.45226287753
+Delta structure score without fairness:  -55440.45226287753
+----Processing edge removal of:  X2 and X1 ----
+Old structure score before fairness:  -26915.360924751123
+fairness_score_baseline:  0.27300841434339373
+fairness_score_new:  0.27300841434339373
+Old structure score after fairness:  -26915.360924751123
+New structure score before fairness:  -48851.8903120365
+New structure score after fairness:  -48851.8903120365
+Delta structure score:  -21936.529387285376
+Delta structure score without fairness:  -21936.529387285376
+----Processing edge reversal of:  A2 and M ----
+fairness_score_baseline:  0.27300841434339373
+fairness_score_new:  0.2740459176862142
+Old structure score after fairness:  -135305.09611139353
+New structure score before fairness:  -135305.09611139353
+New structure score after fairness:  -135305.09611139353
+Delta structure score:  0.0
+Delta structure score without fairness:  0.0
+----Processing edge reversal of:  A2 and X3 ----
+fairness_score_baseline:  0.27300841434339373
+fairness_score_new:  0.26621787427558474
+Old structure score after fairness:  -93425.78397423022
+New structure score before fairness:  -93425.78397423022
+New structure score after fairness:  -93425.78397423022
+Delta structure score:  0.0
+Delta structure score without fairness:  0.0
+----Processing edge reversal of:  M and X4 ----
+fairness_score_baseline:  0.27300841434339373
+fairness_score_new:  0.27300841434339373
+Old structure score after fairness:  -152328.50544771465
+New structure score before fairness:  -164768.1587172545
+New structure score after fairness:  -164768.1587172545
+Delta structure score:  -12439.65326953985
+Delta structure score without fairness:  -12439.65326953985
+----Processing edge reversal of:  X3 and Y ----
+fairness_score_baseline:  0.27300841434339373
+fairness_score_new:  0.10091776599253
+Old structure score after fairness:  -88374.87466794011
+New structure score before fairness:  -85761.60253191313
+New structure score after fairness:  -85761.60253191313
+Delta structure score:  2613.272136026979
+Delta structure score without fairness:  2613.272136026986
+----Processing edge reversal of:  Y and X2 ----
+fairness_score_baseline:  0.27300841434339373
+fairness_score_new:  0.21443028663535946
+Old structure score after fairness:  -122009.90502629714
+New structure score before fairness:  -120804.89749435982
+New structure score after fairness:  -120804.89749435982
+Delta structure score:  1205.0075319373282
+Delta structure score without fairness:  1205.0075319373427
+----Processing edge reversal of:  X2 and A1 ----
+fairness_score_baseline:  0.27300841434339373
+fairness_score_new:  0.3402809344852623
+Old structure score after fairness:  -71624.36983771814
+New structure score before fairness:  -76862.17074552826
+New structure score after fairness:  -76862.17074552826
+Delta structure score:  -5237.800907810117
+Delta structure score without fairness:  -5237.800907810117
+----Processing edge reversal of:  X2 and X1 ----
+fairness_score_baseline:  0.27300841434339373
+fairness_score_new:  0.21704713158949918
+Old structure score after fairness:  -98522.79608959878
+New structure score before fairness:  -102889.30641402931
+New structure score after fairness:  -102889.30641402931
+Delta structure score:  -4366.510324430536
+Delta structure score without fairness:  -4366.510324430532
+=====Model edges:  [('A2', 'M'), ('A2', 'X3'), ('A2', 'X4'), ('M', 'X4'), ('X3', 'Y'), ('Y', 'X2'), ('X2', 'A1'), ('X2', 'X1')] =====
+fairness_score_baseline:  0.27300841434339373
+----Processing edge addition of:  X4 and X2 ----
+Old structure score before fairness:  -71607.43516484766
+fairness_score_baseline:  0.27300841434339373
+fairness_score_new:  0.3053910754760935
+Old structure score after fairness:  -71607.43516484766
+New structure score before fairness:  -71256.2538632937
+New structure score after fairness:  -71256.2538632937
+Delta structure score with fairness:  351.1813015539519
+Delta structure score without fairness:  351.1813015539519
+----Processing edge addition of:  A2 and X1 ----
+Old structure score before fairness:  -26915.360924751123
+fairness_score_baseline:  0.27300841434339373
+fairness_score_new:  0.27300841434339373
+Old structure score after fairness:  -26915.360924751123
+New structure score before fairness:  -26932.270731834622
+New structure score after fairness:  -26932.270731834622
+Delta structure score with fairness:  -16.90980708349889
+Delta structure score without fairness:  -16.90980708349889
+----Processing edge addition of:  Y and X4 ----
+Old structure score before fairness:  -68039.95791908294
+fairness_score_baseline:  0.27300841434339373
+fairness_score_new:  0.2701075104867169
+Old structure score after fairness:  -68039.95791908294
+New structure score before fairness:  -68175.3417208847
+New structure score after fairness:  -68175.3417208847
+Delta structure score with fairness:  -135.3838018017559
+Delta structure score without fairness:  -135.3838018017559
+----Processing edge addition of:  A1 and X4 ----
+Old structure score before fairness:  -68039.95791908294
+fairness_score_baseline:  0.27300841434339373
+fairness_score_new:  0.27013278918435846
+Old structure score after fairness:  -68039.95791908294
+New structure score before fairness:  -68396.90968337825
+New structure score after fairness:  -68396.90968337825
+Delta structure score with fairness:  -356.9517642953142
+Delta structure score without fairness:  -356.9517642953142
+----Processing edge addition of:  Y and M ----
+Old structure score before fairness:  -79851.71694365394
+fairness_score_baseline:  0.27300841434339373
+fairness_score_new:  0.24664835526173723
+Old structure score after fairness:  -79851.71694365394
+New structure score before fairness:  -78025.80362843472
+New structure score after fairness:  -78025.80362843472
+Delta structure score with fairness:  1825.9133152192226
+Delta structure score without fairness:  1825.9133152192226
+----Processing edge addition of:  X3 and A1 ----
+Old structure score before fairness:  -16.93467287048403
+fairness_score_baseline:  0.27300841434339373
+fairness_score_new:  0.27300841434339373
+Old structure score after fairness:  -16.93467287048403
+New structure score before fairness:  -33.86934574096806
+New structure score after fairness:  -33.86934574096806
+Delta structure score with fairness:  -16.93467287048403
+Delta structure score without fairness:  -16.93467287048403
+----Processing edge addition of:  X3 and X2 ----
+Old structure score before fairness:  -71607.43516484766
+fairness_score_baseline:  0.27300841434339373
+fairness_score_new:  0.21008416836196708
+Old structure score after fairness:  -71607.43516484766
+New structure score before fairness:  -70413.3308139485
+New structure score after fairness:  -70413.3308139485
+Delta structure score with fairness:  1194.104350899157
+Delta structure score without fairness:  1194.104350899157
+----Processing edge addition of:  Y and A1 ----
+Old structure score before fairness:  -16.93467287048403
+fairness_score_baseline:  0.27300841434339373
+fairness_score_new:  0.27305842042166373
+Old structure score after fairness:  -16.93467287048403
+New structure score before fairness:  -33.86934574096806
+New structure score after fairness:  -33.86934574096806
+Delta structure score with fairness:  -16.93467287048403
+Delta structure score without fairness:  -16.93467287048403
+----Processing edge addition of:  X2 and X4 ----
+Old structure score before fairness:  -68039.95791908294
+fairness_score_baseline:  0.27300841434339373
+fairness_score_new:  0.27013278918435846
+Old structure score after fairness:  -68039.95791908294
+New structure score before fairness:  -68754.05974274794
+New structure score after fairness:  -68754.05974274794
+Delta structure score with fairness:  -714.1018236649979
+Delta structure score without fairness:  -714.1018236649979
+----Processing edge addition of:  M and A1 ----
+Old structure score before fairness:  -16.93467287048403
+fairness_score_baseline:  0.27300841434339373
+fairness_score_new:  0.27305842042166373
+Old structure score after fairness:  -16.93467287048403
+New structure score before fairness:  -67.73869148193612
+New structure score after fairness:  -67.73869148193612
+Delta structure score with fairness:  -50.804018611452086
+Delta structure score without fairness:  -50.804018611452086
+----Processing edge addition of:  X3 and X1 ----
+Old structure score before fairness:  -26915.360924751123
+fairness_score_baseline:  0.27300841434339373
+fairness_score_new:  0.27300841434339373
+Old structure score after fairness:  -26915.360924751123
+New structure score before fairness:  -26931.569134269943
+New structure score after fairness:  -26931.569134269943
+Delta structure score with fairness:  -16.208209518819785
+Delta structure score without fairness:  -16.208209518819785
+----Processing edge addition of:  X4 and X1 ----
+Old structure score before fairness:  -26915.360924751123
+fairness_score_baseline:  0.27300841434339373
+fairness_score_new:  0.27300841434339373
+Old structure score after fairness:  -26915.360924751123
+New structure score before fairness:  -27046.938850726685
+New structure score after fairness:  -27046.938850726685
+Delta structure score with fairness:  -131.5779259755618
+Delta structure score without fairness:  -131.5779259755618
+----Processing edge addition of:  X4 and A1 ----
+Old structure score before fairness:  -16.93467287048403
+fairness_score_baseline:  0.27300841434339373
+fairness_score_new:  0.27305842042166373
+Old structure score after fairness:  -16.93467287048403
+New structure score before fairness:  -152.41205583435624
+New structure score after fairness:  -152.41205583435624
+Delta structure score with fairness:  -135.4773829638722
+Delta structure score without fairness:  -135.4773829638722
+----Processing edge addition of:  X3 and M ----
+Old structure score before fairness:  -79851.71694365394
+fairness_score_baseline:  0.27300841434339373
+fairness_score_new:  0.2755047771528534
+Old structure score after fairness:  -79851.71694365394
+New structure score before fairness:  -79883.78293697043
+New structure score after fairness:  -79883.78293697043
+Delta structure score with fairness:  -32.06599331648613
+Delta structure score without fairness:  -32.06599331648613
+----Processing edge addition of:  A2 and A1 ----
+Old structure score before fairness:  -16.93467287048403
+fairness_score_baseline:  0.27300841434339373
+fairness_score_new:  0.27300841434339373
+Old structure score after fairness:  -16.93467287048403
+New structure score before fairness:  -33.86934574096806
+New structure score after fairness:  -33.86934574096806
+Delta structure score with fairness:  -16.93467287048403
+Delta structure score without fairness:  -16.93467287048403
+----Processing edge addition of:  X3 and X4 ----
+Old structure score before fairness:  -68039.95791908294
+fairness_score_baseline:  0.27300841434339373
+fairness_score_new:  0.2747109081575809
+Old structure score after fairness:  -68039.95791908294
+New structure score before fairness:  -68398.10739272254
+New structure score after fairness:  -68398.10739272254
+Delta structure score with fairness:  -358.149473639598
+Delta structure score without fairness:  -358.149473639598
+----Processing edge addition of:  M and X1 ----
+Old structure score before fairness:  -26915.360924751123
+fairness_score_baseline:  0.27300841434339373
+fairness_score_new:  0.27300841434339373
+Old structure score after fairness:  -26915.360924751123
+New structure score before fairness:  -26963.713221363974
+New structure score after fairness:  -26963.713221363974
+Delta structure score with fairness:  -48.352296612851205
+Delta structure score without fairness:  -48.352296612851205
+----Processing edge addition of:  A2 and Y ----
+Old structure score before fairness:  -50402.46986144949
+fairness_score_baseline:  0.27300841434339373
+fairness_score_new:  0.10582836725418243
+Old structure score after fairness:  -50402.46986144949
+New structure score before fairness:  -47791.980163727814
+New structure score after fairness:  -47791.980163727814
+Delta structure score with fairness:  2610.4896977216777
+Delta structure score without fairness:  2610.4896977216777
+----Processing edge addition of:  X2 and M ----
+Old structure score before fairness:  -79851.71694365394
+fairness_score_baseline:  0.27300841434339373
+fairness_score_new:  0.2739282892797671
+Old structure score after fairness:  -79851.71694365394
+New structure score before fairness:  -79917.86460035501
+New structure score after fairness:  -79917.86460035501
+Delta structure score with fairness:  -66.14765670106863
+Delta structure score without fairness:  -66.14765670106863
+----Processing edge addition of:  X1 and X4 ----
+Old structure score before fairness:  -68039.95791908294
+fairness_score_baseline:  0.27300841434339373
+fairness_score_new:  0.27013278918435846
+Old structure score after fairness:  -68039.95791908294
+New structure score before fairness:  -68394.74478748962
+New structure score after fairness:  -68394.74478748962
+Delta structure score with fairness:  -354.78686840667797
+Delta structure score without fairness:  -354.78686840667797
+----Processing edge addition of:  X1 and A1 ----
+Old structure score before fairness:  -16.93467287048403
+fairness_score_baseline:  0.27300841434339373
+fairness_score_new:  0.27305897173867677
+Old structure score after fairness:  -16.93467287048403
+New structure score before fairness:  -33.86934574096806
+New structure score after fairness:  -33.86934574096806
+Delta structure score with fairness:  -16.93467287048403
+Delta structure score without fairness:  -16.93467287048403
+----Processing edge addition of:  X1 and M ----
+Old structure score before fairness:  -79851.71694365394
+fairness_score_baseline:  0.27300841434339373
+fairness_score_new:  0.2739282892797671
+Old structure score after fairness:  -79851.71694365394
+New structure score before fairness:  -79884.00921503373
+New structure score after fairness:  -79884.00921503373
+Delta structure score with fairness:  -32.29227137978887
+Delta structure score without fairness:  -32.29227137978887
+----Processing edge addition of:  X4 and Y ----
+Old structure score before fairness:  -50402.46986144949
+fairness_score_baseline:  0.27300841434339373
+fairness_score_new:  0.11507566564408134
+Old structure score after fairness:  -50402.46986144949
+New structure score before fairness:  -46098.351749831934
+New structure score after fairness:  -46098.351749831934
+Delta structure score with fairness:  4304.118111617558
+Delta structure score without fairness:  4304.118111617558
+----Processing edge addition of:  M and X2 ----
+Old structure score before fairness:  -71607.43516484766
+fairness_score_baseline:  0.27300841434339373
+fairness_score_new:  0.3079704414996458
+Old structure score after fairness:  -71607.43516484766
+New structure score before fairness:  -71277.67742014356
+New structure score after fairness:  -71277.67742014356
+Delta structure score with fairness:  329.7577447040967
+Delta structure score without fairness:  329.7577447040967
+----Processing edge addition of:  M and Y ----
+Old structure score before fairness:  -50402.46986144949
+fairness_score_baseline:  0.27300841434339373
+fairness_score_new:  0.09918321953232367
+Old structure score after fairness:  -50402.46986144949
+New structure score before fairness:  -46104.482536385614
+New structure score after fairness:  -46104.482536385614
+Delta structure score with fairness:  4297.9873250638775
+Delta structure score without fairness:  4297.9873250638775
+----Processing edge addition of:  Y and X1 ----
+Old structure score before fairness:  -26915.360924751123
+fairness_score_baseline:  0.27300841434339373
+fairness_score_new:  0.3965272043795218
+Old structure score after fairness:  -26915.360924751123
+New structure score before fairness:  -25148.516845155733
+New structure score after fairness:  -25148.516845155733
+Delta structure score with fairness:  1766.8440795953902
+Delta structure score without fairness:  1766.8440795953902
+----Processing edge addition of:  A1 and X1 ----
+Old structure score before fairness:  -26915.360924751123
+fairness_score_baseline:  0.27300841434339373
+fairness_score_new:  0.27300841434339373
+Old structure score after fairness:  -26915.360924751123
+New structure score before fairness:  -26932.295597621607
+New structure score after fairness:  -26932.295597621607
+Delta structure score with fairness:  -16.934672870484064
+Delta structure score without fairness:  -16.934672870484064
+----Processing edge addition of:  X4 and X3 ----
+Old structure score before fairness:  -37972.404806490624
+fairness_score_baseline:  0.27300841434339373
+fairness_score_new:  0.27236337906395236
+Old structure score after fairness:  -37972.404806490624
+New structure score before fairness:  -38057.79616177801
+New structure score after fairness:  -38057.79616177801
+Delta structure score with fairness:  -85.39135528738552
+Delta structure score without fairness:  -85.39135528738552
+----Processing edge addition of:  A1 and M ----
+Old structure score before fairness:  -79851.71694365394
+fairness_score_baseline:  0.27300841434339373
+fairness_score_new:  0.2739282892797671
+Old structure score after fairness:  -79851.71694365394
+New structure score before fairness:  -79884.16720983811
+New structure score after fairness:  -79884.16720983811
+Delta structure score with fairness:  -32.45026618416887
+Delta structure score without fairness:  -32.45026618416887
+----Processing edge addition of:  M and X3 ----
+Old structure score before fairness:  -37972.404806490624
+fairness_score_baseline:  0.27300841434339373
+fairness_score_new:  0.2713824717090503
+Old structure score after fairness:  -37972.404806490624
+New structure score before fairness:  -38004.47079980711
+New structure score after fairness:  -38004.47079980711
+Delta structure score with fairness:  -32.06599331648613
+Delta structure score without fairness:  -32.06599331648613
+----Processing edge addition of:  A2 and X2 ----
+Old structure score before fairness:  -71607.43516484766
+fairness_score_baseline:  0.27300841434339373
+fairness_score_new:  0.2823886070116751
+Old structure score after fairness:  -71607.43516484766
+New structure score before fairness:  -71548.41846564214
+New structure score after fairness:  -71548.41846564214
+Delta structure score with fairness:  59.01669920551649
+Delta structure score without fairness:  59.01669920551649
+----Processing edge removal of:  A2 and M ----
+Old structure score before fairness:  -79851.71694365394
+fairness_score_baseline:  0.27300841434339373
+fairness_score_new:  0.27300841434339373
+Old structure score after fairness:  -79851.71694365394
+New structure score before fairness:  -98233.79059190527
+New structure score after fairness:  -98233.79059190527
+Delta structure score:  -18382.07364825133
+Delta structure score without fairness:  -18382.07364825133
+----Processing edge removal of:  A2 and X3 ----
+Old structure score before fairness:  -37972.404806490624
+fairness_score_baseline:  0.27300841434339373
+fairness_score_new:  0.0002999908390739492
+Old structure score after fairness:  -37972.404806490624
+New structure score before fairness:  -54465.15078861143
+New structure score after fairness:  -54465.15078861143
+Delta structure score:  -16492.745982120803
+Delta structure score without fairness:  -16492.745982120803
+----Processing edge removal of:  M and X4 ----
+Old structure score before fairness:  -68039.95791908294
+fairness_score_baseline:  0.27300841434339373
+fairness_score_new:  0.27300841434339373
+Old structure score after fairness:  -68039.95791908294
+New structure score before fairness:  -147586.85075106812
+New structure score after fairness:  -147586.85075106812
+Delta structure score:  -79546.89283198518
+Delta structure score without fairness:  -79546.89283198518
+----Processing edge removal of:  X3 and Y ----
+Old structure score before fairness:  -50402.46986144949
+fairness_score_baseline:  0.27300841434339373
+fairness_score_new:  0.004720201243411215
+Old structure score after fairness:  -50402.46986144949
+New structure score before fairness:  -54409.87195035687
+New structure score after fairness:  -54409.87195035687
+Delta structure score:  -4007.40208890738
+Delta structure score without fairness:  -4007.40208890738
+----Processing edge removal of:  Y and X2 ----
+Old structure score before fairness:  -71607.43516484766
+fairness_score_baseline:  0.27300841434339373
+fairness_score_new:  0.6109996817681936
+Old structure score after fairness:  -71607.43516484766
+New structure score before fairness:  -80020.58262462658
+New structure score after fairness:  -80020.58262462658
+Delta structure score:  -8413.14745977892
+Delta structure score without fairness:  -8413.14745977892
+----Processing edge removal of:  X2 and A1 ----
+Old structure score before fairness:  -16.93467287048403
+fairness_score_baseline:  0.27300841434339373
+fairness_score_new:  0.44413510364943304
+Old structure score after fairness:  -16.93467287048403
+New structure score before fairness:  -55457.386935748014
+New structure score after fairness:  -55457.386935748014
+Delta structure score:  -55440.45226287753
+Delta structure score without fairness:  -55440.45226287753
+----Processing edge removal of:  X2 and X1 ----
+Old structure score before fairness:  -26915.360924751123
+fairness_score_baseline:  0.27300841434339373
+fairness_score_new:  0.27300841434339373
+Old structure score after fairness:  -26915.360924751123
+New structure score before fairness:  -48851.8903120365
+New structure score after fairness:  -48851.8903120365
+Delta structure score:  -21936.529387285376
+Delta structure score without fairness:  -21936.529387285376
+----Processing edge reversal of:  A2 and M ----
+fairness_score_baseline:  0.27300841434339373
+fairness_score_new:  0.2742721941453513
+Old structure score after fairness:  -135305.09611139353
+New structure score before fairness:  -135305.09611139353
+New structure score after fairness:  -135305.09611139353
+Delta structure score:  0.0
+Delta structure score without fairness:  0.0
+----Processing edge reversal of:  A2 and X3 ----
+fairness_score_baseline:  0.27300841434339373
+fairness_score_new:  0.26621787427558474
+Old structure score after fairness:  -93425.78397423022
+New structure score before fairness:  -93425.78397423022
+New structure score after fairness:  -93425.78397423022
+Delta structure score:  0.0
+Delta structure score without fairness:  0.0
+----Processing edge reversal of:  M and X4 ----
+fairness_score_baseline:  0.27300841434339373
+fairness_score_new:  0.2701668889542067
+Old structure score after fairness:  -147891.6748627369
+New structure score before fairness:  -147891.67486273684
+New structure score after fairness:  -147891.67486273684
+Delta structure score:  5.820766091346741e-11
+Delta structure score without fairness:  4.3655745685100555e-11
+----Processing edge reversal of:  X3 and Y ----
+fairness_score_baseline:  0.27300841434339373
+fairness_score_new:  0.10089303861190146
+Old structure score after fairness:  -88374.87466794011
+New structure score before fairness:  -85761.60253191313
+New structure score after fairness:  -85761.60253191313
+Delta structure score:  2613.272136026979
+Delta structure score without fairness:  2613.272136026986
+----Processing edge reversal of:  Y and X2 ----
+fairness_score_baseline:  0.27300841434339373
+fairness_score_new:  0.21443028663535946
+Old structure score after fairness:  -122009.90502629714
+New structure score before fairness:  -120804.89749435982
+New structure score after fairness:  -120804.89749435982
+Delta structure score:  1205.0075319373282
+Delta structure score without fairness:  1205.0075319373427
+----Processing edge reversal of:  X2 and A1 ----
+fairness_score_baseline:  0.27300841434339373
+fairness_score_new:  0.3402809344852623
+Old structure score after fairness:  -71624.36983771814
+New structure score before fairness:  -76862.17074552826
+New structure score after fairness:  -76862.17074552826
+Delta structure score:  -5237.800907810117
+Delta structure score without fairness:  -5237.800907810117
+----Processing edge reversal of:  X2 and X1 ----
+fairness_score_baseline:  0.27300841434339373
+fairness_score_new:  0.21704713158949918
+Old structure score after fairness:  -98522.79608959878
+New structure score before fairness:  -102889.30641402931
+New structure score after fairness:  -102889.30641402931
+Delta structure score:  -4366.510324430536
+Delta structure score without fairness:  -4366.510324430532
+=====Model edges:  [('A2', 'M'), ('A2', 'X3'), ('A2', 'X4'), ('M', 'X4'), ('X3', 'Y'), ('X4', 'Y'), ('Y', 'X2'), ('X2', 'A1'), ('X2', 'X1')] =====
+fairness_score_baseline:  0.11507566564408134
+----Processing edge addition of:  X3 and X1 ----
+Old structure score before fairness:  -26915.360924751123
+fairness_score_baseline:  0.11507566564408134
+fairness_score_new:  0.11507566564408134
+Old structure score after fairness:  -26915.360924751123
+New structure score before fairness:  -26931.569134269943
+New structure score after fairness:  -26931.569134269943
+Delta structure score with fairness:  -16.208209518819785
+Delta structure score without fairness:  -16.208209518819785
+----Processing edge addition of:  X3 and X4 ----
+Old structure score before fairness:  -68039.95791908294
+fairness_score_baseline:  0.11507566564408134
+fairness_score_new:  0.18530126285931392
+Old structure score after fairness:  -68039.95791908294
+New structure score before fairness:  -68398.10739272254
+New structure score after fairness:  -68398.10739272254
+Delta structure score with fairness:  -358.149473639598
+Delta structure score without fairness:  -358.149473639598
+----Processing edge addition of:  Y and X1 ----
+Old structure score before fairness:  -26915.360924751123
+fairness_score_baseline:  0.11507566564408134
+fairness_score_new:  0.13703504794572463
+Old structure score after fairness:  -26915.360924751123
+New structure score before fairness:  -25148.516845155733
+New structure score after fairness:  -25148.516845155733
+Delta structure score with fairness:  1766.8440795953902
+Delta structure score without fairness:  1766.8440795953902
+----Processing edge addition of:  A2 and X1 ----
+Old structure score before fairness:  -26915.360924751123
+fairness_score_baseline:  0.11507566564408134
+fairness_score_new:  0.11507566564408134
+Old structure score after fairness:  -26915.360924751123
+New structure score before fairness:  -26932.270731834622
+New structure score after fairness:  -26932.270731834622
+Delta structure score with fairness:  -16.90980708349889
+Delta structure score without fairness:  -16.90980708349889
+----Processing edge addition of:  X3 and X2 ----
+Old structure score before fairness:  -71607.43516484766
+fairness_score_baseline:  0.11507566564408134
+fairness_score_new:  0.12990412430249898
+Old structure score after fairness:  -71607.43516484766
+New structure score before fairness:  -70413.3308139485
+New structure score after fairness:  -70413.3308139485
+Delta structure score with fairness:  1194.104350899157
+Delta structure score without fairness:  1194.104350899157
+----Processing edge addition of:  Y and A1 ----
+Old structure score before fairness:  -16.93467287048403
+fairness_score_baseline:  0.11507566564408134
+fairness_score_new:  0.11515039910297997
+Old structure score after fairness:  -16.93467287048403
+New structure score before fairness:  -33.86934574096806
+New structure score after fairness:  -33.86934574096806
+Delta structure score with fairness:  -16.93467287048403
+Delta structure score without fairness:  -16.93467287048403
+----Processing edge addition of:  M and A1 ----
+Old structure score before fairness:  -16.93467287048403
+fairness_score_baseline:  0.11507566564408134
+fairness_score_new:  0.11510039302470987
+Old structure score after fairness:  -16.93467287048403
+New structure score before fairness:  -67.73869148193612
+New structure score after fairness:  -67.73869148193612
+Delta structure score with fairness:  -50.804018611452086
+Delta structure score without fairness:  -50.804018611452086
+----Processing edge addition of:  X3 and M ----
+Old structure score before fairness:  -79851.71694365394
+fairness_score_baseline:  0.11507566564408134
+fairness_score_new:  0.1839949584521967
+Old structure score after fairness:  -79851.71694365394
+New structure score before fairness:  -79883.78293697043
+New structure score after fairness:  -79883.78293697043
+Delta structure score with fairness:  -32.06599331648613
+Delta structure score without fairness:  -32.06599331648613
+----Processing edge addition of:  A2 and A1 ----
+Old structure score before fairness:  -16.93467287048403
+fairness_score_baseline:  0.11507566564408134
+fairness_score_new:  0.11505038694643988
+Old structure score after fairness:  -16.93467287048403
+New structure score before fairness:  -33.86934574096806
+New structure score after fairness:  -33.86934574096806
+Delta structure score with fairness:  -16.93467287048403
+Delta structure score without fairness:  -16.93467287048403
+----Processing edge addition of:  X3 and A1 ----
+Old structure score before fairness:  -16.93467287048403
+fairness_score_baseline:  0.11507566564408134
+fairness_score_new:  0.11505038694643988
+Old structure score after fairness:  -16.93467287048403
+New structure score before fairness:  -33.86934574096806
+New structure score after fairness:  -33.86934574096806
+Delta structure score with fairness:  -16.93467287048403
+Delta structure score without fairness:  -16.93467287048403
+----Processing edge addition of:  X4 and A1 ----
+Old structure score before fairness:  -16.93467287048403
+fairness_score_baseline:  0.11507566564408134
+fairness_score_new:  0.11512567172235144
+Old structure score after fairness:  -16.93467287048403
+New structure score before fairness:  -152.41205583435624
+New structure score after fairness:  -152.41205583435624
+Delta structure score with fairness:  -135.4773829638722
+Delta structure score without fairness:  -135.4773829638722
+----Processing edge addition of:  A2 and Y ----
+Old structure score before fairness:  -46098.351749831934
+fairness_score_baseline:  0.11507566564408134
+fairness_score_new:  0.0189787850081794
+Old structure score after fairness:  -46098.351749831934
+New structure score before fairness:  -45477.680127970976
+New structure score after fairness:  -45477.680127970976
+Delta structure score with fairness:  620.6716218609581
+Delta structure score without fairness:  620.6716218609581
+----Processing edge addition of:  X4 and X1 ----
+Old structure score before fairness:  -26915.360924751123
+fairness_score_baseline:  0.11507566564408134
+fairness_score_new:  0.11507566564408134
+Old structure score after fairness:  -26915.360924751123
+New structure score before fairness:  -27046.938850726685
+New structure score after fairness:  -27046.938850726685
+Delta structure score with fairness:  -131.5779259755618
+Delta structure score without fairness:  -131.5779259755618
+----Processing edge addition of:  X1 and A1 ----
+Old structure score before fairness:  -16.93467287048403
+fairness_score_baseline:  0.11507566564408134
+fairness_score_new:  0.11512622303936437
+Old structure score after fairness:  -16.93467287048403
+New structure score before fairness:  -33.86934574096806
+New structure score after fairness:  -33.86934574096806
+Delta structure score with fairness:  -16.93467287048403
+Delta structure score without fairness:  -16.93467287048403
+----Processing edge addition of:  X4 and X2 ----
+Old structure score before fairness:  -71607.43516484766
+fairness_score_baseline:  0.11507566564408134
+fairness_score_new:  0.10587897403046775
+Old structure score after fairness:  -71607.43516484766
+New structure score before fairness:  -71256.2538632937
+New structure score after fairness:  -71256.2538632937
+Delta structure score with fairness:  351.1813015539519
+Delta structure score without fairness:  351.1813015539519
+----Processing edge addition of:  M and X2 ----
+Old structure score before fairness:  -71607.43516484766
+fairness_score_baseline:  0.11507566564408134
+fairness_score_new:  0.10560523700756153
+Old structure score after fairness:  -71607.43516484766
+New structure score before fairness:  -71277.67742014356
+New structure score after fairness:  -71277.67742014356
+Delta structure score with fairness:  329.7577447040967
+Delta structure score without fairness:  329.7577447040967
+----Processing edge addition of:  M and X1 ----
+Old structure score before fairness:  -26915.360924751123
+fairness_score_baseline:  0.11507566564408134
+fairness_score_new:  0.11507566564408134
+Old structure score after fairness:  -26915.360924751123
+New structure score before fairness:  -26963.713221363974
+New structure score after fairness:  -26963.713221363974
+Delta structure score with fairness:  -48.352296612851205
+Delta structure score without fairness:  -48.352296612851205
+----Processing edge addition of:  M and Y ----
+Old structure score before fairness:  -46098.351749831934
+fairness_score_baseline:  0.11507566564408134
+fairness_score_new:  0.16712257135299957
+Old structure score after fairness:  -46098.351749831934
+New structure score before fairness:  -46295.92688101974
+New structure score after fairness:  -46295.92688101974
+Delta structure score with fairness:  -197.5751311878048
+Delta structure score without fairness:  -197.5751311878048
+----Processing edge addition of:  A1 and X1 ----
+Old structure score before fairness:  -26915.360924751123
+fairness_score_baseline:  0.11507566564408134
+fairness_score_new:  0.11507566564408134
+Old structure score after fairness:  -26915.360924751123
+New structure score before fairness:  -26932.295597621607
+New structure score after fairness:  -26932.295597621607
+Delta structure score with fairness:  -16.934672870484064
+Delta structure score without fairness:  -16.934672870484064
+----Processing edge addition of:  X4 and X3 ----
+Old structure score before fairness:  -37972.404806490624
+fairness_score_baseline:  0.11507566564408134
+fairness_score_new:  0.19122781010983625
+Old structure score after fairness:  -37972.404806490624
+New structure score before fairness:  -38057.79616177801
+New structure score after fairness:  -38057.79616177801
+Delta structure score with fairness:  -85.39135528738552
+Delta structure score without fairness:  -85.39135528738552
+----Processing edge addition of:  M and X3 ----
+Old structure score before fairness:  -37972.404806490624
+fairness_score_baseline:  0.11507566564408134
+fairness_score_new:  0.19034856886251306
+Old structure score after fairness:  -37972.404806490624
+New structure score before fairness:  -38004.47079980711
+New structure score after fairness:  -38004.47079980711
+Delta structure score with fairness:  -32.06599331648613
+Delta structure score without fairness:  -32.06599331648613
+----Processing edge addition of:  A2 and X2 ----
+Old structure score before fairness:  -71607.43516484766
+fairness_score_baseline:  0.11507566564408134
+fairness_score_new:  0.19740422398180257
+Old structure score after fairness:  -71607.43516484766
+New structure score before fairness:  -71548.41846564214
+New structure score after fairness:  -71548.41846564214
+Delta structure score with fairness:  59.01669920551649
+Delta structure score without fairness:  59.01669920551649
+----Processing edge removal of:  A2 and M ----
+Old structure score before fairness:  -79851.71694365394
+fairness_score_baseline:  0.11507566564408134
+fairness_score_new:  0.3007648062751808
+Old structure score after fairness:  -79851.71694365394
+New structure score before fairness:  -98233.79059190527
+New structure score after fairness:  -98233.79059190527
+Delta structure score:  -18382.07364825133
+Delta structure score without fairness:  -18382.07364825133
+----Processing edge removal of:  A2 and X3 ----
+Old structure score before fairness:  -37972.404806490624
+fairness_score_baseline:  0.11507566564408134
+fairness_score_new:  0.21320609970967352
+Old structure score after fairness:  -37972.404806490624
+New structure score before fairness:  -54465.15078861143
+New structure score after fairness:  -54465.15078861143
+Delta structure score:  -16492.745982120803
+Delta structure score without fairness:  -16492.745982120803
+----Processing edge removal of:  M and X4 ----
+Old structure score before fairness:  -68039.95791908294
+fairness_score_baseline:  0.11507566564408134
+fairness_score_new:  0.18598425712769406
+Old structure score after fairness:  -68039.95791908294
+New structure score before fairness:  -147586.85075106812
+New structure score after fairness:  -147586.85075106812
+Delta structure score:  -79546.89283198518
+Delta structure score without fairness:  -79546.89283198518
+----Processing edge removal of:  X3 and Y ----
+Old structure score before fairness:  -46098.351749831934
+fairness_score_baseline:  0.11507566564408134
+fairness_score_new:  0.14487797063287922
+Old structure score after fairness:  -46098.351749831934
+New structure score before fairness:  -52891.48040186748
+New structure score after fairness:  -52891.48040186748
+Delta structure score:  -6793.1286520355425
+Delta structure score without fairness:  -6793.1286520355425
+----Processing edge removal of:  Y and X2 ----
+Old structure score before fairness:  -71607.43516484766
+fairness_score_baseline:  0.11507566564408134
+fairness_score_new:  0.22818490039225825
+Old structure score after fairness:  -71607.43516484766
+New structure score before fairness:  -80020.58262462658
+New structure score after fairness:  -80020.58262462658
+Delta structure score:  -8413.14745977892
+Delta structure score without fairness:  -8413.14745977892
+----Processing edge removal of:  X2 and A1 ----
+Old structure score before fairness:  -16.93467287048403
+fairness_score_baseline:  0.11507566564408134
+fairness_score_new:  0.1412797457663978
+Old structure score after fairness:  -16.93467287048403
+New structure score before fairness:  -55457.386935748014
+New structure score after fairness:  -55457.386935748014
+Delta structure score:  -55440.45226287753
+Delta structure score without fairness:  -55440.45226287753
+----Processing edge removal of:  X2 and X1 ----
+Old structure score before fairness:  -26915.360924751123
+fairness_score_baseline:  0.11507566564408134
+fairness_score_new:  0.11507566564408134
+Old structure score after fairness:  -26915.360924751123
+New structure score before fairness:  -48851.8903120365
+New structure score after fairness:  -48851.8903120365
+Delta structure score:  -21936.529387285376
+Delta structure score without fairness:  -21936.529387285376
+----Processing edge reversal of:  A2 and M ----
+fairness_score_baseline:  0.11507566564408134
+fairness_score_new:  0.1878069293074489
+Old structure score after fairness:  -135305.09611139353
+New structure score before fairness:  -135305.09611139353
+New structure score after fairness:  -135305.09611139353
+Delta structure score:  0.0
+Delta structure score without fairness:  0.0
+----Processing edge reversal of:  A2 and X3 ----
+fairness_score_baseline:  0.11507566564408134
+fairness_score_new:  0.18512502219066007
+Old structure score after fairness:  -93425.78397423022
+New structure score before fairness:  -93425.78397423022
+New structure score after fairness:  -93425.78397423022
+Delta structure score:  0.0
+Delta structure score without fairness:  0.0
+----Processing edge reversal of:  M and X4 ----
+fairness_score_baseline:  0.11507566564408134
+fairness_score_new:  0.10699113858976506
+Old structure score after fairness:  -147891.6748627369
+New structure score before fairness:  -147891.67486273684
+New structure score after fairness:  -147891.67486273684
+Delta structure score:  5.820766091346741e-11
+Delta structure score without fairness:  4.3655745685100555e-11
+----Processing edge reversal of:  X3 and Y ----
+fairness_score_baseline:  0.11507566564408134
+fairness_score_new:  0.07730449703492992
+Old structure score after fairness:  -84070.75655632257
+New structure score before fairness:  -84243.21098342373
+New structure score after fairness:  -84243.21098342373
+Delta structure score:  -172.45442710116913
+Delta structure score without fairness:  -172.4544271011764
+----Processing edge reversal of:  X4 and Y ----
+fairness_score_baseline:  0.11507566564408134
+fairness_score_new:  0.2701075104867169
+Old structure score after fairness:  -114138.30966891488
+New structure score before fairness:  -118577.8115823342
+New structure score after fairness:  -118577.8115823342
+Delta structure score:  -4439.5019134193135
+Delta structure score without fairness:  -4439.501913419321
+----Processing edge reversal of:  Y and X2 ----
+fairness_score_baseline:  0.11507566564408134
+fairness_score_new:  0.1176716199339477
+Old structure score after fairness:  -117705.7869146796
+New structure score before fairness:  -115154.63648262635
+New structure score after fairness:  -115154.63648262635
+Delta structure score:  2551.150432053255
+Delta structure score without fairness:  2551.1504320532404
+----Processing edge reversal of:  X2 and A1 ----
+fairness_score_baseline:  0.11507566564408134
+fairness_score_new:  0.17392035762816993
+Old structure score after fairness:  -71624.36983771814
+New structure score before fairness:  -76862.17074552826
+New structure score after fairness:  -76862.17074552826
+Delta structure score:  -5237.800907810117
+Delta structure score without fairness:  -5237.800907810117
+----Processing edge reversal of:  X2 and X1 ----
+fairness_score_baseline:  0.11507566564408134
+fairness_score_new:  0.1369089601196707
+Old structure score after fairness:  -98522.79608959878
+New structure score before fairness:  -102889.30641402931
+New structure score after fairness:  -102889.30641402931
+Delta structure score:  -4366.510324430536
+Delta structure score without fairness:  -4366.510324430532
+=====Model edges:  [('A2', 'M'), ('A2', 'X3'), ('A2', 'X4'), ('M', 'X4'), ('X3', 'Y'), ('X4', 'Y'), ('X2', 'A1'), ('X2', 'X1'), ('X2', 'Y')] =====
+fairness_score_baseline:  0.1176716199339477
+----Processing edge addition of:  X3 and X1 ----
+Old structure score before fairness:  -26915.360924751123
+fairness_score_baseline:  0.1176716199339477
+fairness_score_new:  0.11735631035787164
+Old structure score after fairness:  -26915.360924751123
+New structure score before fairness:  -26931.569134269943
+New structure score after fairness:  -26931.569134269943
+Delta structure score with fairness:  -16.208209518819785
+Delta structure score without fairness:  -16.208209518819785
+----Processing edge addition of:  X2 and M ----
+Old structure score before fairness:  -79851.71694365394
+fairness_score_baseline:  0.1176716199339477
+fairness_score_new:  0.11709059743529993
+Old structure score after fairness:  -79851.71694365394
+New structure score before fairness:  -79917.86460035501
+New structure score after fairness:  -79917.86460035501
+Delta structure score with fairness:  -66.14765670106863
+Delta structure score without fairness:  -66.14765670106863
+----Processing edge addition of:  X3 and X4 ----
+Old structure score before fairness:  -68039.95791908294
+fairness_score_baseline:  0.1176716199339477
+fairness_score_new:  0.11845636219486
+Old structure score after fairness:  -68039.95791908294
+New structure score before fairness:  -68398.10739272254
+New structure score after fairness:  -68398.10739272254
+Delta structure score with fairness:  -358.149473639598
+Delta structure score without fairness:  -358.149473639598
+----Processing edge addition of:  A1 and Y ----
+Old structure score before fairness:  -35134.053857999774
+fairness_score_baseline:  0.1176716199339477
+fairness_score_new:  0.1176716199339477
+Old structure score after fairness:  -35134.053857999774
+New structure score before fairness:  -35438.87796966849
+New structure score after fairness:  -35438.87796966849
+Delta structure score with fairness:  -304.82411166871316
+Delta structure score without fairness:  -304.82411166871316
+----Processing edge addition of:  A1 and X4 ----
+Old structure score before fairness:  -68039.95791908294
+fairness_score_baseline:  0.1176716199339477
+fairness_score_new:  0.11609607092498098
+Old structure score after fairness:  -68039.95791908294
+New structure score before fairness:  -68396.90968337825
+New structure score after fairness:  -68396.90968337825
+Delta structure score with fairness:  -356.9517642953142
+Delta structure score without fairness:  -356.9517642953142
+----Processing edge addition of:  X2 and X4 ----
+Old structure score before fairness:  -68039.95791908294
+fairness_score_baseline:  0.1176716199339477
+fairness_score_new:  0.12008994138243123
+Old structure score after fairness:  -68039.95791908294
+New structure score before fairness:  -68754.05974274794
+New structure score after fairness:  -68754.05974274794
+Delta structure score with fairness:  -714.1018236649979
+Delta structure score without fairness:  -714.1018236649979
+----Processing edge addition of:  Y and X1 ----
+Old structure score before fairness:  -26915.360924751123
+fairness_score_baseline:  0.1176716199339477
+fairness_score_new:  0.1526097004294683
+Old structure score after fairness:  -26915.360924751123
+New structure score before fairness:  -25148.516845155733
+New structure score after fairness:  -25148.516845155733
+Delta structure score with fairness:  1766.8440795953902
+Delta structure score without fairness:  1766.8440795953902
+----Processing edge addition of:  A2 and X1 ----
+Old structure score before fairness:  -26915.360924751123
+fairness_score_baseline:  0.1176716199339477
+fairness_score_new:  0.11764689255331917
+Old structure score after fairness:  -26915.360924751123
+New structure score before fairness:  -26932.270731834622
+New structure score after fairness:  -26932.270731834622
+Delta structure score with fairness:  -16.90980708349889
+Delta structure score without fairness:  -16.90980708349889
+----Processing edge addition of:  X3 and X2 ----
+Old structure score before fairness:  -80020.58262462658
+fairness_score_baseline:  0.1176716199339477
+fairness_score_new:  0.11460509719619238
+Old structure score after fairness:  -80020.58262462658
+New structure score before fairness:  -80031.48580566476
+New structure score after fairness:  -80031.48580566476
+Delta structure score with fairness:  -10.903181038185721
+Delta structure score without fairness:  -10.903181038185721
+----Processing edge addition of:  Y and A1 ----
+Old structure score before fairness:  -16.93467287048403
+fairness_score_baseline:  0.1176716199339477
+fairness_score_new:  0.1604328650900222
+Old structure score after fairness:  -16.93467287048403
+New structure score before fairness:  -33.86934574096806
+New structure score after fairness:  -33.86934574096806
+Delta structure score with fairness:  -16.93467287048403
+Delta structure score without fairness:  -16.93467287048403
+----Processing edge addition of:  X1 and X3 ----
+Old structure score before fairness:  -37972.404806490624
+fairness_score_baseline:  0.1176716199339477
+fairness_score_new:  0.1153481850189817
+Old structure score after fairness:  -37972.404806490624
+New structure score before fairness:  -37982.744887405766
+New structure score after fairness:  -37982.744887405766
+Delta structure score with fairness:  -10.340080915142607
+Delta structure score without fairness:  -10.340080915142607
+----Processing edge addition of:  M and A1 ----
+Old structure score before fairness:  -16.93467287048403
+fairness_score_baseline:  0.1176716199339477
+fairness_score_new:  0.11733103166023018
+Old structure score after fairness:  -16.93467287048403
+New structure score before fairness:  -67.73869148193612
+New structure score after fairness:  -67.73869148193612
+Delta structure score with fairness:  -50.804018611452086
+Delta structure score without fairness:  -50.804018611452086
+----Processing edge addition of:  X2 and X3 ----
+Old structure score before fairness:  -37972.404806490624
+fairness_score_baseline:  0.1176716199339477
+fairness_score_new:  0.1111179033255979
+Old structure score after fairness:  -37972.404806490624
+New structure score before fairness:  -37993.42086357928
+New structure score after fairness:  -37993.42086357928
+Delta structure score with fairness:  -21.016057088658272
+Delta structure score without fairness:  -21.016057088658272
+----Processing edge addition of:  X3 and M ----
+Old structure score before fairness:  -79851.71694365394
+fairness_score_baseline:  0.1176716199339477
+fairness_score_new:  0.1161107927144237
+Old structure score after fairness:  -79851.71694365394
+New structure score before fairness:  -79883.78293697043
+New structure score after fairness:  -79883.78293697043
+Delta structure score with fairness:  -32.06599331648613
+Delta structure score without fairness:  -32.06599331648613
+----Processing edge addition of:  X1 and A2 ----
+Old structure score before fairness:  -55453.37916773959
+fairness_score_baseline:  0.1176716199339477
+fairness_score_new:  0.11264771972066434
+Old structure score after fairness:  -55453.37916773959
+New structure score before fairness:  -55458.98121209531
+New structure score after fairness:  -55458.98121209531
+Delta structure score with fairness:  -5.602044355713588
+Delta structure score without fairness:  -5.602044355713588
+----Processing edge addition of:  A2 and A1 ----
+Old structure score before fairness:  -16.93467287048403
+fairness_score_baseline:  0.1176716199339477
+fairness_score_new:  0.11764689255331917
+Old structure score after fairness:  -16.93467287048403
+New structure score before fairness:  -33.86934574096806
+New structure score after fairness:  -33.86934574096806
+Delta structure score with fairness:  -16.93467287048403
+Delta structure score without fairness:  -16.93467287048403
+----Processing edge addition of:  X3 and A1 ----
+Old structure score before fairness:  -16.93467287048403
+fairness_score_baseline:  0.1176716199339477
+fairness_score_new:  0.11735631035787164
+Old structure score after fairness:  -16.93467287048403
+New structure score before fairness:  -33.86934574096806
+New structure score after fairness:  -33.86934574096806
+Delta structure score with fairness:  -16.93467287048403
+Delta structure score without fairness:  -16.93467287048403
+----Processing edge addition of:  X4 and A1 ----
+Old structure score before fairness:  -16.93467287048403
+fairness_score_baseline:  0.1176716199339477
+fairness_score_new:  0.16053232592954936
+Old structure score after fairness:  -16.93467287048403
+New structure score before fairness:  -152.41205583435624
+New structure score after fairness:  -152.41205583435624
+Delta structure score with fairness:  -135.4773829638722
+Delta structure score without fairness:  -135.4773829638722
+----Processing edge addition of:  X1 and Y ----
+Old structure score before fairness:  -35134.053857999774
+fairness_score_baseline:  0.1176716199339477
+fairness_score_new:  0.12385873260635993
+Old structure score after fairness:  -35134.053857999774
+New structure score before fairness:  -33056.17119786745
+New structure score after fairness:  -33056.17119786745
+Delta structure score with fairness:  2077.8826601323235
+Delta structure score without fairness:  2077.8826601323235
+----Processing edge addition of:  A2 and Y ----
+Old structure score before fairness:  -35134.053857999774
+fairness_score_baseline:  0.1176716199339477
+fairness_score_new:  0.026320808685746266
+Old structure score after fairness:  -35134.053857999774
+New structure score before fairness:  -34446.80692100429
+New structure score after fairness:  -34446.80692100429
+Delta structure score with fairness:  687.2469369954852
+Delta structure score without fairness:  687.2469369954852
+----Processing edge addition of:  X4 and X1 ----
+Old structure score before fairness:  -26915.360924751123
+fairness_score_baseline:  0.1176716199339477
+fairness_score_new:  0.16053232592954936
+Old structure score after fairness:  -26915.360924751123
+New structure score before fairness:  -27046.938850726685
+New structure score after fairness:  -27046.938850726685
+Delta structure score with fairness:  -131.5779259755618
+Delta structure score without fairness:  -131.5779259755618
+----Processing edge addition of:  X1 and X4 ----
+Old structure score before fairness:  -68039.95791908294
+fairness_score_baseline:  0.1176716199339477
+fairness_score_new:  0.11746883903580274
+Old structure score after fairness:  -68039.95791908294
+New structure score before fairness:  -68394.74478748962
+New structure score after fairness:  -68394.74478748962
+Delta structure score with fairness:  -354.78686840667797
+Delta structure score without fairness:  -354.78686840667797
+----Processing edge addition of:  A1 and X3 ----
+Old structure score before fairness:  -37972.404806490624
+fairness_score_baseline:  0.1176716199339477
+fairness_score_new:  0.11478433523268772
+Old structure score after fairness:  -37972.404806490624
+New structure score before fairness:  -37983.04010914833
+New structure score after fairness:  -37983.04010914833
+Delta structure score with fairness:  -10.635302657705324
+Delta structure score without fairness:  -10.635302657705324
+----Processing edge addition of:  A1 and A2 ----
+Old structure score before fairness:  -55453.37916773959
+fairness_score_baseline:  0.1176716199339477
+fairness_score_new:  0.1187943789601642
+Old structure score after fairness:  -55453.37916773959
+New structure score before fairness:  -55458.77583890284
+New structure score after fairness:  -55458.77583890284
+Delta structure score with fairness:  -5.396671163245628
+Delta structure score without fairness:  -5.396671163245628
+----Processing edge addition of:  X1 and A1 ----
+Old structure score before fairness:  -16.93467287048403
+fairness_score_baseline:  0.1176716199339477
+fairness_score_new:  0.11733158297724311
+Old structure score after fairness:  -16.93467287048403
+New structure score before fairness:  -33.86934574096806
+New structure score after fairness:  -33.86934574096806
+Delta structure score with fairness:  -16.93467287048403
+Delta structure score without fairness:  -16.93467287048403
+----Processing edge addition of:  X1 and M ----
+Old structure score before fairness:  -79851.71694365394
+fairness_score_baseline:  0.1176716199339477
+fairness_score_new:  0.11652084693177
+Old structure score after fairness:  -79851.71694365394
+New structure score before fairness:  -79884.00921503373
+New structure score after fairness:  -79884.00921503373
+Delta structure score with fairness:  -32.29227137978887
+Delta structure score without fairness:  -32.29227137978887
+----Processing edge addition of:  X4 and X2 ----
+Old structure score before fairness:  -80020.58262462658
+fairness_score_baseline:  0.1176716199339477
+fairness_score_new:  0.12242691356786095
+Old structure score after fairness:  -80020.58262462658
+New structure score before fairness:  -80105.12487382311
+New structure score after fairness:  -80105.12487382311
+Delta structure score with fairness:  -84.54224919652916
+Delta structure score without fairness:  -84.54224919652916
+----Processing edge addition of:  M and X2 ----
+Old structure score before fairness:  -80020.58262462658
+fairness_score_baseline:  0.1176716199339477
+fairness_score_new:  0.11860346007469924
+Old structure score after fairness:  -80020.58262462658
+New structure score before fairness:  -80053.26570994967
+New structure score after fairness:  -80053.26570994967
+Delta structure score with fairness:  -32.68308532309311
+Delta structure score without fairness:  -32.68308532309311
+----Processing edge addition of:  X2 and A2 ----
+Old structure score before fairness:  -55453.37916773959
+fairness_score_baseline:  0.1176716199339477
+fairness_score_new:  0.11920996465027689
+Old structure score after fairness:  -55453.37916773959
+New structure score before fairness:  -55464.40761183741
+New structure score after fairness:  -55464.40761183741
+Delta structure score with fairness:  -11.028444097813917
+Delta structure score without fairness:  -11.028444097813917
+----Processing edge addition of:  M and X1 ----
+Old structure score before fairness:  -26915.360924751123
+fairness_score_baseline:  0.1176716199339477
+fairness_score_new:  0.11735631035787164
+Old structure score after fairness:  -26915.360924751123
+New structure score before fairness:  -26963.713221363974
+New structure score after fairness:  -26963.713221363974
+Delta structure score with fairness:  -48.352296612851205
+Delta structure score without fairness:  -48.352296612851205
+----Processing edge addition of:  M and Y ----
+Old structure score before fairness:  -35134.053857999774
+fairness_score_baseline:  0.1176716199339477
+fairness_score_new:  0.078599901992212
+Old structure score after fairness:  -35134.053857999774
+New structure score before fairness:  -35894.71664582837
+New structure score after fairness:  -35894.71664582837
+Delta structure score with fairness:  -760.6627878285944
+Delta structure score without fairness:  -760.6627878285944
+----Processing edge addition of:  A1 and X1 ----
+Old structure score before fairness:  -26915.360924751123
+fairness_score_baseline:  0.1176716199339477
+fairness_score_new:  0.11735631035787164
+Old structure score after fairness:  -26915.360924751123
+New structure score before fairness:  -26932.295597621607
+New structure score after fairness:  -26932.295597621607
+Delta structure score with fairness:  -16.934672870484064
+Delta structure score without fairness:  -16.934672870484064
+----Processing edge addition of:  X4 and X3 ----
+Old structure score before fairness:  -37972.404806490624
+fairness_score_baseline:  0.1176716199339477
+fairness_score_new:  0.1165983369757333
+Old structure score after fairness:  -37972.404806490624
+New structure score before fairness:  -38057.79616177801
+New structure score after fairness:  -38057.79616177801
+Delta structure score with fairness:  -85.39135528738552
+Delta structure score without fairness:  -85.39135528738552
+----Processing edge addition of:  A1 and M ----
+Old structure score before fairness:  -79851.71694365394
+fairness_score_baseline:  0.1176716199339477
+fairness_score_new:  0.11450351297356665
+Old structure score after fairness:  -79851.71694365394
+New structure score before fairness:  -79884.16720983811
+New structure score after fairness:  -79884.16720983811
+Delta structure score with fairness:  -32.45026618416887
+Delta structure score without fairness:  -32.45026618416887
+----Processing edge addition of:  M and X3 ----
+Old structure score before fairness:  -37972.404806490624
+fairness_score_baseline:  0.1176716199339477
+fairness_score_new:  0.11631310418050889
+Old structure score after fairness:  -37972.404806490624
+New structure score before fairness:  -38004.47079980711
+New structure score after fairness:  -38004.47079980711
+Delta structure score with fairness:  -32.06599331648613
+Delta structure score without fairness:  -32.06599331648613
+----Processing edge addition of:  A2 and X2 ----
+Old structure score before fairness:  -80020.58262462658
+fairness_score_baseline:  0.1176716199339477
+fairness_score_new:  0.1126017099332185
+Old structure score after fairness:  -80020.58262462658
+New structure score before fairness:  -80031.61106872439
+New structure score after fairness:  -80031.61106872439
+Delta structure score with fairness:  -11.028444097813917
+Delta structure score without fairness:  -11.028444097813917
+----Processing edge removal of:  A2 and M ----
+Old structure score before fairness:  -79851.71694365394
+fairness_score_baseline:  0.1176716199339477
+fairness_score_new:  0.24116325416927137
+Old structure score after fairness:  -79851.71694365394
+New structure score before fairness:  -98233.79059190527
+New structure score after fairness:  -98233.79059190527
+Delta structure score:  -18382.07364825133
+Delta structure score without fairness:  -18382.07364825133
+----Processing edge removal of:  A2 and X3 ----
+Old structure score before fairness:  -37972.404806490624
+fairness_score_baseline:  0.1176716199339477
+fairness_score_new:  0.16854143069123895
+Old structure score after fairness:  -37972.404806490624
+New structure score before fairness:  -54465.15078861143
+New structure score after fairness:  -54465.15078861143
+Delta structure score:  -16492.745982120803
+Delta structure score without fairness:  -16492.745982120803
+----Processing edge removal of:  M and X4 ----
+Old structure score before fairness:  -68039.95791908294
+fairness_score_baseline:  0.1176716199339477
+fairness_score_new:  0.11802158059688506
+Old structure score after fairness:  -68039.95791908294
+New structure score before fairness:  -147586.85075106812
+New structure score after fairness:  -147586.85075106812
+Delta structure score:  -79546.89283198518
+Delta structure score without fairness:  -79546.89283198518
+----Processing edge removal of:  X3 and Y ----
+Old structure score before fairness:  -35134.053857999774
+fairness_score_baseline:  0.1176716199339477
+fairness_score_new:  0.1197258521271547
+Old structure score after fairness:  -35134.053857999774
+New structure score before fairness:  -44042.609391338076
+New structure score after fairness:  -44042.609391338076
+Delta structure score:  -8908.555533338302
+Delta structure score without fairness:  -8908.555533338302
+----Processing edge removal of:  X2 and A1 ----
+Old structure score before fairness:  -16.93467287048403
+fairness_score_baseline:  0.1176716199339477
+fairness_score_new:  0.06982332519381684
+Old structure score after fairness:  -16.93467287048403
+New structure score before fairness:  -55457.386935748014
+New structure score after fairness:  -55457.386935748014
+Delta structure score:  -55440.45226287753
+Delta structure score without fairness:  -55440.45226287753
+----Processing edge removal of:  X2 and X1 ----
+Old structure score before fairness:  -26915.360924751123
+fairness_score_baseline:  0.1176716199339477
+fairness_score_new:  0.16053232592954936
+Old structure score after fairness:  -26915.360924751123
+New structure score before fairness:  -48851.8903120365
+New structure score after fairness:  -48851.8903120365
+Delta structure score:  -21936.529387285376
+Delta structure score without fairness:  -21936.529387285376
+----Processing edge removal of:  X2 and Y ----
+Old structure score before fairness:  -35134.053857999774
+fairness_score_baseline:  0.1176716199339477
+fairness_score_new:  0.22818490039225825
+Old structure score after fairness:  -35134.053857999774
+New structure score before fairness:  -46098.351749831934
+New structure score after fairness:  -46098.351749831934
+Delta structure score:  -10964.29789183216
+Delta structure score without fairness:  -10964.29789183216
+----Processing edge reversal of:  A2 and M ----
+fairness_score_baseline:  0.1176716199339477
+fairness_score_new:  0.1166670107562916
+Old structure score after fairness:  -135305.09611139353
+New structure score before fairness:  -135305.09611139353
+New structure score after fairness:  -135305.09611139353
+Delta structure score:  0.0
+Delta structure score without fairness:  0.0
+----Processing edge reversal of:  A2 and X3 ----
+fairness_score_baseline:  0.1176716199339477
+fairness_score_new:  0.11674236704999319
+Old structure score after fairness:  -93425.78397423022
+New structure score before fairness:  -93425.78397423022
+New structure score after fairness:  -93425.78397423022
+Delta structure score:  0.0
+Delta structure score without fairness:  0.0
+----Processing edge reversal of:  M and X4 ----
+fairness_score_baseline:  0.1176716199339477
+fairness_score_new:  0.11214622394361173
+Old structure score after fairness:  -147891.6748627369
+New structure score before fairness:  -147891.67486273684
+New structure score after fairness:  -147891.67486273684
+Delta structure score:  5.820766091346741e-11
+Delta structure score without fairness:  4.3655745685100555e-11
+----Processing edge reversal of:  X3 and Y ----
+fairness_score_baseline:  0.1176716199339477
+fairness_score_new:  0.09103101550182868
+Old structure score after fairness:  -73106.4586644904
+New structure score before fairness:  -75394.33997289433
+New structure score after fairness:  -75394.33997289433
+Delta structure score:  -2287.8813084039284
+Delta structure score without fairness:  -2287.8813084039357
+----Processing edge reversal of:  X4 and Y ----
+fairness_score_baseline:  0.1176716199339477
+fairness_score_new:  0.21440555925473093
+Old structure score after fairness:  -103174.01177708272
+New structure score before fairness:  -108959.65659061793
+New structure score after fairness:  -108959.65659061793
+Delta structure score:  -5785.644813535211
+Delta structure score without fairness:  -5785.644813535218
+----Processing edge reversal of:  X2 and A1 ----
+fairness_score_baseline:  0.1176716199339477
+fairness_score_new:  0.11195399995366562
+Old structure score after fairness:  -80037.51729749706
+New structure score before fairness:  -80037.51729749706
+New structure score after fairness:  -80037.51729749706
+Delta structure score:  0.0
+Delta structure score without fairness:  -3.552713678800501e-14
+----Processing edge reversal of:  X2 and X1 ----
+fairness_score_baseline:  0.1176716199339477
+fairness_score_new:  0.1183821800529743
+Old structure score after fairness:  -106935.9435493777
+New structure score before fairness:  -106935.94354937771
+New structure score after fairness:  -106935.94354937771
+Delta structure score:  -1.4551915228366852e-11
+Delta structure score without fairness:  -1.0913936421275139e-11
+=====Model edges:  [('A2', 'M'), ('A2', 'X3'), ('A2', 'X4'), ('M', 'X4'), ('X3', 'Y'), ('X4', 'Y'), ('X2', 'A1'), ('X2', 'X1'), ('X2', 'Y'), ('X1', 'Y')] =====
+fairness_score_baseline:  0.12385873260635993
+----Processing edge addition of:  X3 and X2 ----
+Old structure score before fairness:  -80020.58262462658
+fairness_score_baseline:  0.12385873260635993
+fairness_score_new:  0.11959151267311008
+Old structure score after fairness:  -80020.58262462658
+New structure score before fairness:  -80031.48580566476
+New structure score after fairness:  -80031.48580566476
+Delta structure score with fairness:  -10.903181038185721
+Delta structure score without fairness:  -10.903181038185721
+----Processing edge addition of:  X1 and X3 ----
+Old structure score before fairness:  -37972.404806490624
+fairness_score_baseline:  0.12385873260635993
+fairness_score_new:  0.12493499592683932
+Old structure score after fairness:  -37972.404806490624
+New structure score before fairness:  -37982.744887405766
+New structure score after fairness:  -37982.744887405766
+Delta structure score with fairness:  -10.340080915142607
+Delta structure score without fairness:  -10.340080915142607
+----Processing edge addition of:  X3 and X1 ----
+Old structure score before fairness:  -26915.360924751123
+fairness_score_baseline:  0.12385873260635993
+fairness_score_new:  0.1329171636643166
+Old structure score after fairness:  -26915.360924751123
+New structure score before fairness:  -26931.569134269943
+New structure score after fairness:  -26931.569134269943
+Delta structure score with fairness:  -16.208209518819785
+Delta structure score without fairness:  -16.208209518819785
+----Processing edge addition of:  A1 and Y ----
+Old structure score before fairness:  -33056.17119786745
+fairness_score_baseline:  0.12385873260635993
+fairness_score_new:  0.12385873260635993
+Old structure score after fairness:  -33056.17119786745
+New structure score before fairness:  -33665.81942120488
+New structure score after fairness:  -33665.81942120488
+Delta structure score with fairness:  -609.6482233374263
+Delta structure score without fairness:  -609.6482233374263
+----Processing edge addition of:  A1 and X4 ----
+Old structure score before fairness:  -68039.95791908294
+fairness_score_baseline:  0.12385873260635993
+fairness_score_new:  0.12529504406591563
+Old structure score after fairness:  -68039.95791908294
+New structure score before fairness:  -68396.90968337825
+New structure score after fairness:  -68396.90968337825
+Delta structure score with fairness:  -356.9517642953142
+Delta structure score without fairness:  -356.9517642953142
+----Processing edge addition of:  X2 and X4 ----
+Old structure score before fairness:  -68039.95791908294
+fairness_score_baseline:  0.12385873260635993
+fairness_score_new:  0.12506651503806943
+Old structure score after fairness:  -68039.95791908294
+New structure score before fairness:  -68754.05974274794
+New structure score after fairness:  -68754.05974274794
+Delta structure score with fairness:  -714.1018236649979
+Delta structure score without fairness:  -714.1018236649979
+----Processing edge addition of:  A2 and X1 ----
+Old structure score before fairness:  -26915.360924751123
+fairness_score_baseline:  0.12385873260635993
+fairness_score_new:  0.1221596285792036
+Old structure score after fairness:  -26915.360924751123
+New structure score before fairness:  -26932.270731834622
+New structure score after fairness:  -26932.270731834622
+Delta structure score with fairness:  -16.90980708349889
+Delta structure score without fairness:  -16.90980708349889
+----Processing edge addition of:  X3 and M ----
+Old structure score before fairness:  -79851.71694365394
+fairness_score_baseline:  0.12385873260635993
+fairness_score_new:  0.12702579694000926
+Old structure score after fairness:  -79851.71694365394
+New structure score before fairness:  -79883.78293697043
+New structure score after fairness:  -79883.78293697043
+Delta structure score with fairness:  -32.06599331648613
+Delta structure score without fairness:  -32.06599331648613
+----Processing edge addition of:  X4 and X3 ----
+Old structure score before fairness:  -37972.404806490624
+fairness_score_baseline:  0.12385873260635993
+fairness_score_new:  0.12631548247584212
+Old structure score after fairness:  -37972.404806490624
+New structure score before fairness:  -38057.79616177801
+New structure score after fairness:  -38057.79616177801
+Delta structure score with fairness:  -85.39135528738552
+Delta structure score without fairness:  -85.39135528738552
+----Processing edge addition of:  M and A1 ----
+Old structure score before fairness:  -16.93467287048403
+fairness_score_baseline:  0.12385873260635993
+fairness_score_new:  0.12721575565460974
+Old structure score after fairness:  -16.93467287048403
+New structure score before fairness:  -67.73869148193612
+New structure score after fairness:  -67.73869148193612
+Delta structure score with fairness:  -50.804018611452086
+Delta structure score without fairness:  -50.804018611452086
+----Processing edge addition of:  X2 and X3 ----
+Old structure score before fairness:  -37972.404806490624
+fairness_score_baseline:  0.12385873260635993
+fairness_score_new:  0.12126754327067679
+Old structure score after fairness:  -37972.404806490624
+New structure score before fairness:  -37993.42086357928
+New structure score after fairness:  -37993.42086357928
+Delta structure score with fairness:  -21.016057088658272
+Delta structure score without fairness:  -21.016057088658272
+----Processing edge addition of:  X2 and A2 ----
+Old structure score before fairness:  -55453.37916773959
+fairness_score_baseline:  0.12385873260635993
+fairness_score_new:  0.1284232292854639
+Old structure score after fairness:  -55453.37916773959
+New structure score before fairness:  -55464.40761183741
+New structure score after fairness:  -55464.40761183741
+Delta structure score with fairness:  -11.028444097813917
+Delta structure score without fairness:  -11.028444097813917
+----Processing edge addition of:  Y and A1 ----
+Old structure score before fairness:  -16.93467287048403
+fairness_score_baseline:  0.12385873260635993
+fairness_score_new:  0.1322112378585938
+Old structure score after fairness:  -16.93467287048403
+New structure score before fairness:  -33.86934574096806
+New structure score after fairness:  -33.86934574096806
+Delta structure score with fairness:  -16.93467287048403
+Delta structure score without fairness:  -16.93467287048403
+----Processing edge addition of:  X1 and A2 ----
+Old structure score before fairness:  -55453.37916773959
+fairness_score_baseline:  0.12385873260635993
+fairness_score_new:  0.12245711547264204
+Old structure score after fairness:  -55453.37916773959
+New structure score before fairness:  -55458.98121209531
+New structure score after fairness:  -55458.98121209531
+Delta structure score with fairness:  -5.602044355713588
+Delta structure score without fairness:  -5.602044355713588
+----Processing edge addition of:  A2 and A1 ----
+Old structure score before fairness:  -16.93467287048403
+fairness_score_baseline:  0.12385873260635993
+fairness_score_new:  0.1238340052257314
+Old structure score after fairness:  -16.93467287048403
+New structure score before fairness:  -33.86934574096806
+New structure score after fairness:  -33.86934574096806
+Delta structure score with fairness:  -16.93467287048403
+Delta structure score without fairness:  -16.93467287048403
+----Processing edge addition of:  X3 and A1 ----
+Old structure score before fairness:  -16.93467287048403
+fairness_score_baseline:  0.12385873260635993
+fairness_score_new:  0.12724048303523827
+Old structure score after fairness:  -16.93467287048403
+New structure score before fairness:  -33.86934574096806
+New structure score after fairness:  -33.86934574096806
+Delta structure score with fairness:  -16.93467287048403
+Delta structure score without fairness:  -16.93467287048403
+----Processing edge addition of:  X4 and A1 ----
+Old structure score before fairness:  -16.93467287048403
+fairness_score_baseline:  0.12385873260635993
+fairness_score_new:  0.13218595916095233
+Old structure score after fairness:  -16.93467287048403
+New structure score before fairness:  -152.41205583435624
+New structure score after fairness:  -152.41205583435624
+Delta structure score with fairness:  -135.4773829638722
+Delta structure score without fairness:  -135.4773829638722
+----Processing edge addition of:  X3 and X4 ----
+Old structure score before fairness:  -68039.95791908294
+fairness_score_baseline:  0.12385873260635993
+fairness_score_new:  0.12594410233435382
+Old structure score after fairness:  -68039.95791908294
+New structure score before fairness:  -68398.10739272254
+New structure score after fairness:  -68398.10739272254
+Delta structure score with fairness:  -358.149473639598
+Delta structure score without fairness:  -358.149473639598
+----Processing edge addition of:  A2 and Y ----
+Old structure score before fairness:  -33056.17119786745
+fairness_score_baseline:  0.12385873260635993
+fairness_score_new:  0.08144463152086423
+Old structure score after fairness:  -33056.17119786745
+New structure score before fairness:  -32583.062387887698
+New structure score after fairness:  -32583.062387887698
+Delta structure score with fairness:  473.10880997975255
+Delta structure score without fairness:  473.10880997975255
+----Processing edge addition of:  X4 and X1 ----
+Old structure score before fairness:  -26915.360924751123
+fairness_score_baseline:  0.12385873260635993
+fairness_score_new:  0.12511889015429767
+Old structure score after fairness:  -26915.360924751123
+New structure score before fairness:  -27046.938850726685
+New structure score after fairness:  -27046.938850726685
+Delta structure score with fairness:  -131.5779259755618
+Delta structure score without fairness:  -131.5779259755618
+----Processing edge addition of:  X1 and X4 ----
+Old structure score before fairness:  -68039.95791908294
+fairness_score_baseline:  0.12385873260635993
+fairness_score_new:  0.12533079778680278
+Old structure score after fairness:  -68039.95791908294
+New structure score before fairness:  -68394.74478748962
+New structure score after fairness:  -68394.74478748962
+Delta structure score with fairness:  -354.78686840667797
+Delta structure score without fairness:  -354.78686840667797
+----Processing edge addition of:  A1 and X3 ----
+Old structure score before fairness:  -37972.404806490624
+fairness_score_baseline:  0.12385873260635993
+fairness_score_new:  0.12473284823066044
+Old structure score after fairness:  -37972.404806490624
+New structure score before fairness:  -37983.04010914833
+New structure score after fairness:  -37983.04010914833
+Delta structure score with fairness:  -10.635302657705324
+Delta structure score without fairness:  -10.635302657705324
+----Processing edge addition of:  A1 and A2 ----
+Old structure score before fairness:  -55453.37916773959
+fairness_score_baseline:  0.12385873260635993
+fairness_score_new:  0.12671690273521397
+Old structure score after fairness:  -55453.37916773959
+New structure score before fairness:  -55458.77583890284
+New structure score after fairness:  -55458.77583890284
+Delta structure score with fairness:  -5.396671163245628
+Delta structure score without fairness:  -5.396671163245628
+----Processing edge addition of:  X1 and A1 ----
+Old structure score before fairness:  -16.93467287048403
+fairness_score_baseline:  0.12385873260635993
+fairness_score_new:  0.12724048303523827
+Old structure score after fairness:  -16.93467287048403
+New structure score before fairness:  -33.86934574096806
+New structure score after fairness:  -33.86934574096806
+Delta structure score with fairness:  -16.93467287048403
+Delta structure score without fairness:  -16.93467287048403
+----Processing edge addition of:  X1 and M ----
+Old structure score before fairness:  -79851.71694365394
+fairness_score_baseline:  0.12385873260635993
+fairness_score_new:  0.1345716928983791
+Old structure score after fairness:  -79851.71694365394
+New structure score before fairness:  -79884.00921503373
+New structure score after fairness:  -79884.00921503373
+Delta structure score with fairness:  -32.29227137978887
+Delta structure score without fairness:  -32.29227137978887
+----Processing edge addition of:  X4 and X2 ----
+Old structure score before fairness:  -80020.58262462658
+fairness_score_baseline:  0.12385873260635993
+fairness_score_new:  0.12724244264843043
+Old structure score after fairness:  -80020.58262462658
+New structure score before fairness:  -80105.12487382311
+New structure score after fairness:  -80105.12487382311
+Delta structure score with fairness:  -84.54224919652916
+Delta structure score without fairness:  -84.54224919652916
+----Processing edge addition of:  M and X2 ----
+Old structure score before fairness:  -80020.58262462658
+fairness_score_baseline:  0.12385873260635993
+fairness_score_new:  0.12568682293688227
+Old structure score after fairness:  -80020.58262462658
+New structure score before fairness:  -80053.26570994967
+New structure score after fairness:  -80053.26570994967
+Delta structure score with fairness:  -32.68308532309311
+Delta structure score without fairness:  -32.68308532309311
+----Processing edge addition of:  X2 and M ----
+Old structure score before fairness:  -79851.71694365394
+fairness_score_baseline:  0.12385873260635993
+fairness_score_new:  0.12664669836033982
+Old structure score after fairness:  -79851.71694365394
+New structure score before fairness:  -79917.86460035501
+New structure score after fairness:  -79917.86460035501
+Delta structure score with fairness:  -66.14765670106863
+Delta structure score without fairness:  -66.14765670106863
+----Processing edge addition of:  M and X1 ----
+Old structure score before fairness:  -26915.360924751123
+fairness_score_baseline:  0.12385873260635993
+fairness_score_new:  0.13306244382321075
+Old structure score after fairness:  -26915.360924751123
+New structure score before fairness:  -26963.713221363974
+New structure score after fairness:  -26963.713221363974
+Delta structure score with fairness:  -48.352296612851205
+Delta structure score without fairness:  -48.352296612851205
+----Processing edge addition of:  M and Y ----
+Old structure score before fairness:  -33056.17119786745
+fairness_score_baseline:  0.12385873260635993
+fairness_score_new:  0.09496069440675559
+Old structure score after fairness:  -33056.17119786745
+New structure score before fairness:  -34708.57298640097
+New structure score after fairness:  -34708.57298640097
+Delta structure score with fairness:  -1652.4017885335197
+Delta structure score without fairness:  -1652.4017885335197
+----Processing edge addition of:  A1 and X1 ----
+Old structure score before fairness:  -26915.360924751123
+fairness_score_baseline:  0.12385873260635993
+fairness_score_new:  0.12519456247731575
+Old structure score after fairness:  -26915.360924751123
+New structure score before fairness:  -26932.295597621607
+New structure score after fairness:  -26932.295597621607
+Delta structure score with fairness:  -16.934672870484064
+Delta structure score without fairness:  -16.934672870484064
+----Processing edge addition of:  A1 and M ----
+Old structure score before fairness:  -79851.71694365394
+fairness_score_baseline:  0.12385873260635993
+fairness_score_new:  0.12349300752724801
+Old structure score after fairness:  -79851.71694365394
+New structure score before fairness:  -79884.16720983811
+New structure score after fairness:  -79884.16720983811
+Delta structure score with fairness:  -32.45026618416887
+Delta structure score without fairness:  -32.45026618416887
+----Processing edge addition of:  M and X3 ----
+Old structure score before fairness:  -37972.404806490624
+fairness_score_baseline:  0.12385873260635993
+fairness_score_new:  0.12665946053659038
+Old structure score after fairness:  -37972.404806490624
+New structure score before fairness:  -38004.47079980711
+New structure score after fairness:  -38004.47079980711
+Delta structure score with fairness:  -32.06599331648613
+Delta structure score without fairness:  -32.06599331648613
+----Processing edge addition of:  A2 and X2 ----
+Old structure score before fairness:  -80020.58262462658
+fairness_score_baseline:  0.12385873260635993
+fairness_score_new:  0.12115981267595566
+Old structure score after fairness:  -80020.58262462658
+New structure score before fairness:  -80031.61106872439
+New structure score after fairness:  -80031.61106872439
+Delta structure score with fairness:  -11.028444097813917
+Delta structure score without fairness:  -11.028444097813917
+----Processing edge removal of:  A2 and M ----
+Old structure score before fairness:  -79851.71694365394
+fairness_score_baseline:  0.12385873260635993
+fairness_score_new:  0.2456943474264887
+Old structure score after fairness:  -79851.71694365394
+New structure score before fairness:  -98233.79059190527
+New structure score after fairness:  -98233.79059190527
+Delta structure score:  -18382.07364825133
+Delta structure score without fairness:  -18382.07364825133
+----Processing edge removal of:  A2 and X3 ----
+Old structure score before fairness:  -37972.404806490624
+fairness_score_baseline:  0.12385873260635993
+fairness_score_new:  0.1746172810896523
+Old structure score after fairness:  -37972.404806490624
+New structure score before fairness:  -54465.15078861143
+New structure score after fairness:  -54465.15078861143
+Delta structure score:  -16492.745982120803
+Delta structure score without fairness:  -16492.745982120803
+----Processing edge removal of:  M and X4 ----
+Old structure score before fairness:  -68039.95791908294
+fairness_score_baseline:  0.12385873260635993
+fairness_score_new:  0.1260796225569215
+Old structure score after fairness:  -68039.95791908294
+New structure score before fairness:  -147586.85075106812
+New structure score after fairness:  -147586.85075106812
+Delta structure score:  -79546.89283198518
+Delta structure score without fairness:  -79546.89283198518
+----Processing edge removal of:  X3 and Y ----
+Old structure score before fairness:  -33056.17119786745
+fairness_score_baseline:  0.12385873260635993
+fairness_score_new:  0.1932164630818478
+Old structure score after fairness:  -33056.17119786745
+New structure score before fairness:  -42255.58921906486
+New structure score after fairness:  -42255.58921906486
+Delta structure score:  -9199.418021197409
+Delta structure score without fairness:  -9199.418021197409
+----Processing edge removal of:  X2 and A1 ----
+Old structure score before fairness:  -16.93467287048403
+fairness_score_baseline:  0.12385873260635993
+fairness_score_new:  0.11281948015332477
+Old structure score after fairness:  -16.93467287048403
+New structure score before fairness:  -55457.386935748014
+New structure score after fairness:  -55457.386935748014
+Delta structure score:  -55440.45226287753
+Delta structure score without fairness:  -55440.45226287753
+----Processing edge removal of:  X2 and X1 ----
+Old structure score before fairness:  -26915.360924751123
+fairness_score_baseline:  0.12385873260635993
+fairness_score_new:  0.08904124864442342
+Old structure score after fairness:  -26915.360924751123
+New structure score before fairness:  -48851.8903120365
+New structure score after fairness:  -48851.8903120365
+Delta structure score:  -21936.529387285376
+Delta structure score without fairness:  -21936.529387285376
+----Processing edge removal of:  X2 and Y ----
+Old structure score before fairness:  -33056.17119786745
+fairness_score_baseline:  0.12385873260635993
+fairness_score_new:  0.12918372736280082
+Old structure score after fairness:  -33056.17119786745
+New structure score before fairness:  -38305.116766951665
+New structure score after fairness:  -38305.116766951665
+Delta structure score:  -5248.945569084215
+Delta structure score without fairness:  -5248.945569084215
+----Processing edge reversal of:  A2 and M ----
+fairness_score_baseline:  0.12385873260635993
+fairness_score_new:  0.1256620905271968
+Old structure score after fairness:  -135305.09611139353
+New structure score before fairness:  -135305.09611139353
+New structure score after fairness:  -135305.09611139353
+Delta structure score:  0.0
+Delta structure score without fairness:  0.0
+----Processing edge reversal of:  A2 and X3 ----
+fairness_score_baseline:  0.12385873260635993
+fairness_score_new:  0.12650178732033712
+Old structure score after fairness:  -93425.78397423022
+New structure score before fairness:  -93425.78397423022
+New structure score after fairness:  -93425.78397423022
+Delta structure score:  0.0
+Delta structure score without fairness:  0.0
+----Processing edge reversal of:  M and X4 ----
+fairness_score_baseline:  0.12385873260635993
+fairness_score_new:  0.12385793563448755
+Old structure score after fairness:  -147891.6748627369
+New structure score before fairness:  -147891.67486273684
+New structure score after fairness:  -147891.67486273684
+Delta structure score:  5.820766091346741e-11
+Delta structure score without fairness:  4.3655745685100555e-11
+----Processing edge reversal of:  X3 and Y ----
+fairness_score_baseline:  0.12385873260635993
+fairness_score_new:  0.04683456714590817
+Old structure score after fairness:  -71028.57600435807
+New structure score before fairness:  -73607.31980062112
+New structure score after fairness:  -73607.31980062112
+Delta structure score:  -2578.74379626305
+Delta structure score without fairness:  -2578.743796263043
+----Processing edge reversal of:  X4 and Y ----
+fairness_score_baseline:  0.12385873260635993
+fairness_score_new:  0.3286677335184265
+Old structure score after fairness:  -101096.12911695038
+New structure score before fairness:  -107006.34633194457
+New structure score after fairness:  -107006.34633194457
+Delta structure score:  -5910.217214994191
+Delta structure score without fairness:  -5910.217214994183
+----Processing edge reversal of:  X2 and A1 ----
+fairness_score_baseline:  0.12385873260635993
+fairness_score_new:  0.12096987583901442
+Old structure score after fairness:  -80037.51729749706
+New structure score before fairness:  -80037.51729749706
+New structure score after fairness:  -80037.51729749706
+Delta structure score:  0.0
+Delta structure score without fairness:  -3.552713678800501e-14
+----Processing edge reversal of:  X2 and X1 ----
+fairness_score_baseline:  0.12385873260635993
+fairness_score_new:  0.13467242014183844
+Old structure score after fairness:  -106935.9435493777
+New structure score before fairness:  -106935.94354937771
+New structure score after fairness:  -106935.94354937771
+Delta structure score:  -1.4551915228366852e-11
+Delta structure score without fairness:  -1.0913936421275139e-11
+----Processing edge reversal of:  X1 and Y ----
+fairness_score_baseline:  0.12385873260635993
+fairness_score_new:  0.1526097004294683
+Old structure score after fairness:  -59971.53212261858
+New structure score before fairness:  -60282.57070315551
+New structure score after fairness:  -60282.57070315551
+Delta structure score:  -311.03858053692966
+Delta structure score without fairness:  -311.03858053693693
+=====Model edges:  [('A2', 'M'), ('A2', 'X3'), ('A2', 'X4'), ('A2', 'Y'), ('M', 'X4'), ('X3', 'Y'), ('X4', 'Y'), ('X2', 'A1'), ('X2', 'X1'), ('X2', 'Y'), ('X1', 'Y')] =====
+fairness_score_baseline:  0.08144463152086423
+----Processing edge addition of:  M and X1 ----
+Old structure score before fairness:  -26915.360924751123
+fairness_score_baseline:  0.08144463152086423
+fairness_score_new:  0.08463950736001935
+Old structure score after fairness:  -26915.360924751123
+New structure score before fairness:  -26963.713221363974
+New structure score after fairness:  -26963.713221363974
+Delta structure score with fairness:  -48.352296612851205
+Delta structure score without fairness:  -48.352296612851205
+----Processing edge addition of:  X3 and M ----
+Old structure score before fairness:  -79851.71694365394
+fairness_score_baseline:  0.08144463152086423
+fairness_score_new:  0.08463917982020663
+Old structure score after fairness:  -79851.71694365394
+New structure score before fairness:  -79883.78293697043
+New structure score after fairness:  -79883.78293697043
+Delta structure score with fairness:  -32.06599331648613
+Delta structure score without fairness:  -32.06599331648613
+----Processing edge addition of:  X4 and X1 ----
+Old structure score before fairness:  -26915.360924751123
+fairness_score_baseline:  0.08144463152086423
+fairness_score_new:  0.08202005896442965
+Old structure score after fairness:  -26915.360924751123
+New structure score before fairness:  -27046.938850726685
+New structure score after fairness:  -27046.938850726685
+Delta structure score with fairness:  -131.5779259755618
+Delta structure score without fairness:  -131.5779259755618
+----Processing edge addition of:  X2 and A2 ----
+Old structure score before fairness:  -55453.37916773959
+fairness_score_baseline:  0.08144463152086423
+fairness_score_new:  0.08615476909226683
+Old structure score after fairness:  -55453.37916773959
+New structure score before fairness:  -55464.40761183741
+New structure score after fairness:  -55464.40761183741
+Delta structure score with fairness:  -11.028444097813917
+Delta structure score without fairness:  -11.028444097813917
+----Processing edge addition of:  A2 and X1 ----
+Old structure score before fairness:  -26915.360924751123
+fairness_score_baseline:  0.08144463152086423
+fairness_score_new:  0.07999886578713566
+Old structure score after fairness:  -26915.360924751123
+New structure score before fairness:  -26932.270731834622
+New structure score after fairness:  -26932.270731834622
+Delta structure score with fairness:  -16.90980708349889
+Delta structure score without fairness:  -16.90980708349889
+----Processing edge addition of:  X2 and M ----
+Old structure score before fairness:  -79851.71694365394
+fairness_score_baseline:  0.08144463152086423
+fairness_score_new:  0.08559103114332989
+Old structure score after fairness:  -79851.71694365394
+New structure score before fairness:  -79917.86460035501
+New structure score after fairness:  -79917.86460035501
+Delta structure score with fairness:  -66.14765670106863
+Delta structure score without fairness:  -66.14765670106863
+----Processing edge addition of:  X4 and A1 ----
+Old structure score before fairness:  -16.93467287048403
+fairness_score_baseline:  0.08144463152086423
+fairness_score_new:  0.007664274097306745
+Old structure score after fairness:  -16.93467287048403
+New structure score before fairness:  -152.41205583435624
+New structure score after fairness:  -152.41205583435624
+Delta structure score with fairness:  -135.4773829638722
+Delta structure score without fairness:  -135.4773829638722
+----Processing edge addition of:  X1 and X4 ----
+Old structure score before fairness:  -68039.95791908294
+fairness_score_baseline:  0.08144463152086423
+fairness_score_new:  0.08346345566020019
+Old structure score after fairness:  -68039.95791908294
+New structure score before fairness:  -68394.74478748962
+New structure score after fairness:  -68394.74478748962
+Delta structure score with fairness:  -354.78686840667797
+Delta structure score without fairness:  -354.78686840667797
+----Processing edge addition of:  X3 and A1 ----
+Old structure score before fairness:  -16.93467287048403
+fairness_score_baseline:  0.08144463152086423
+fairness_score_new:  0.08431915404587376
+Old structure score after fairness:  -16.93467287048403
+New structure score before fairness:  -33.86934574096806
+New structure score after fairness:  -33.86934574096806
+Delta structure score with fairness:  -16.93467287048403
+Delta structure score without fairness:  -16.93467287048403
+----Processing edge addition of:  X4 and X2 ----
+Old structure score before fairness:  -80020.58262462658
+fairness_score_baseline:  0.08144463152086423
+fairness_score_new:  0.08555425667337002
+Old structure score after fairness:  -80020.58262462658
+New structure score before fairness:  -80105.12487382311
+New structure score after fairness:  -80105.12487382311
+Delta structure score with fairness:  -84.54224919652916
+Delta structure score without fairness:  -84.54224919652916
+----Processing edge addition of:  X2 and X4 ----
+Old structure score before fairness:  -68039.95791908294
+fairness_score_baseline:  0.08144463152086423
+fairness_score_new:  0.09113235531974684
+Old structure score after fairness:  -68039.95791908294
+New structure score before fairness:  -68754.05974274794
+New structure score after fairness:  -68754.05974274794
+Delta structure score with fairness:  -714.1018236649979
+Delta structure score without fairness:  -714.1018236649979
+----Processing edge addition of:  A2 and A1 ----
+Old structure score before fairness:  -16.93467287048403
+fairness_score_baseline:  0.08144463152086423
+fairness_score_new:  0.08139517675960717
+Old structure score after fairness:  -16.93467287048403
+New structure score before fairness:  -33.86934574096806
+New structure score after fairness:  -33.86934574096806
+Delta structure score with fairness:  -16.93467287048403
+Delta structure score without fairness:  -16.93467287048403
+----Processing edge addition of:  X3 and X1 ----
+Old structure score before fairness:  -26915.360924751123
+fairness_score_baseline:  0.08144463152086423
+fairness_score_new:  0.08344810066879138
+Old structure score after fairness:  -26915.360924751123
+New structure score before fairness:  -26931.569134269943
+New structure score after fairness:  -26931.569134269943
+Delta structure score with fairness:  -16.208209518819785
+Delta structure score without fairness:  -16.208209518819785
+----Processing edge addition of:  X1 and M ----
+Old structure score before fairness:  -79851.71694365394
+fairness_score_baseline:  0.08144463152086423
+fairness_score_new:  0.08463217646894494
+Old structure score after fairness:  -79851.71694365394
+New structure score before fairness:  -79884.00921503373
+New structure score after fairness:  -79884.00921503373
+Delta structure score with fairness:  -32.29227137978887
+Delta structure score without fairness:  -32.29227137978887
+----Processing edge addition of:  M and A1 ----
+Old structure score before fairness:  -16.93467287048403
+fairness_score_baseline:  0.08144463152086423
+fairness_score_new:  0.08431915404587376
+Old structure score after fairness:  -16.93467287048403
+New structure score before fairness:  -67.73869148193612
+New structure score after fairness:  -67.73869148193612
+Delta structure score with fairness:  -50.804018611452086
+Delta structure score without fairness:  -50.804018611452086
+----Processing edge addition of:  X3 and X2 ----
+Old structure score before fairness:  -80020.58262462658
+fairness_score_baseline:  0.08144463152086423
+fairness_score_new:  0.07944477593716814
+Old structure score after fairness:  -80020.58262462658
+New structure score before fairness:  -80031.48580566476
+New structure score after fairness:  -80031.48580566476
+Delta structure score with fairness:  -10.903181038185721
+Delta structure score without fairness:  -10.903181038185721
+----Processing edge addition of:  A1 and X3 ----
+Old structure score before fairness:  -37972.404806490624
+fairness_score_baseline:  0.08144463152086423
+fairness_score_new:  0.08155432172877763
+Old structure score after fairness:  -37972.404806490624
+New structure score before fairness:  -37983.04010914833
+New structure score after fairness:  -37983.04010914833
+Delta structure score with fairness:  -10.635302657705324
+Delta structure score without fairness:  -10.635302657705324
+----Processing edge addition of:  A1 and A2 ----
+Old structure score before fairness:  -55453.37916773959
+fairness_score_baseline:  0.08144463152086423
+fairness_score_new:  0.09385051037913816
+Old structure score after fairness:  -55453.37916773959
+New structure score before fairness:  -55458.77583890284
+New structure score after fairness:  -55458.77583890284
+Delta structure score with fairness:  -5.396671163245628
+Delta structure score without fairness:  -5.396671163245628
+----Processing edge addition of:  X1 and A2 ----
+Old structure score before fairness:  -55453.37916773959
+fairness_score_baseline:  0.08144463152086423
+fairness_score_new:  0.08156236444148823
+Old structure score after fairness:  -55453.37916773959
+New structure score before fairness:  -55458.98121209531
+New structure score after fairness:  -55458.98121209531
+Delta structure score with fairness:  -5.602044355713588
+Delta structure score without fairness:  -5.602044355713588
+----Processing edge addition of:  X1 and X3 ----
+Old structure score before fairness:  -37972.404806490624
+fairness_score_baseline:  0.08144463152086423
+fairness_score_new:  0.08267477229524411
+Old structure score after fairness:  -37972.404806490624
+New structure score before fairness:  -37982.744887405766
+New structure score after fairness:  -37982.744887405766
+Delta structure score with fairness:  -10.340080915142607
+Delta structure score without fairness:  -10.340080915142607
+----Processing edge addition of:  X3 and X4 ----
+Old structure score before fairness:  -68039.95791908294
+fairness_score_baseline:  0.08144463152086423
+fairness_score_new:  0.0926264731807066
+Old structure score after fairness:  -68039.95791908294
+New structure score before fairness:  -68398.10739272254
+New structure score after fairness:  -68398.10739272254
+Delta structure score with fairness:  -358.149473639598
+Delta structure score without fairness:  -358.149473639598
+----Processing edge addition of:  M and X3 ----
+Old structure score before fairness:  -37972.404806490624
+fairness_score_baseline:  0.08144463152086423
+fairness_score_new:  0.08414093675845102
+Old structure score after fairness:  -37972.404806490624
+New structure score before fairness:  -38004.47079980711
+New structure score after fairness:  -38004.47079980711
+Delta structure score with fairness:  -32.06599331648613
+Delta structure score without fairness:  -32.06599331648613
+----Processing edge addition of:  X2 and X3 ----
+Old structure score before fairness:  -37972.404806490624
+fairness_score_baseline:  0.08144463152086423
+fairness_score_new:  0.07897818172234972
+Old structure score after fairness:  -37972.404806490624
+New structure score before fairness:  -37993.42086357928
+New structure score after fairness:  -37993.42086357928
+Delta structure score with fairness:  -21.016057088658272
+Delta structure score without fairness:  -21.016057088658272
+----Processing edge addition of:  M and X2 ----
+Old structure score before fairness:  -80020.58262462658
+fairness_score_baseline:  0.08144463152086423
+fairness_score_new:  0.08399918827883479
+Old structure score after fairness:  -80020.58262462658
+New structure score before fairness:  -80053.26570994967
+New structure score after fairness:  -80053.26570994967
+Delta structure score with fairness:  -32.68308532309311
+Delta structure score without fairness:  -32.68308532309311
+----Processing edge addition of:  X1 and A1 ----
+Old structure score before fairness:  -16.93467287048403
+fairness_score_baseline:  0.08144463152086423
+fairness_score_new:  0.0843438814265024
+Old structure score after fairness:  -16.93467287048403
+New structure score before fairness:  -33.86934574096806
+New structure score after fairness:  -33.86934574096806
+Delta structure score with fairness:  -16.93467287048403
+Delta structure score without fairness:  -16.93467287048403
+----Processing edge addition of:  Y and A1 ----
+Old structure score before fairness:  -16.93467287048403
+fairness_score_baseline:  0.08144463152086423
+fairness_score_new:  0.007664274097306745
+Old structure score after fairness:  -16.93467287048403
+New structure score before fairness:  -33.86934574096806
+New structure score after fairness:  -33.86934574096806
+Delta structure score with fairness:  -16.93467287048403
+Delta structure score without fairness:  -16.93467287048403
+----Processing edge addition of:  A1 and X1 ----
+Old structure score before fairness:  -26915.360924751123
+fairness_score_baseline:  0.08144463152086423
+fairness_score_new:  0.08394107621527713
+Old structure score after fairness:  -26915.360924751123
+New structure score before fairness:  -26932.295597621607
+New structure score after fairness:  -26932.295597621607
+Delta structure score with fairness:  -16.934672870484064
+Delta structure score without fairness:  -16.934672870484064
+----Processing edge addition of:  A1 and X4 ----
+Old structure score before fairness:  -68039.95791908294
+fairness_score_baseline:  0.08144463152086423
+fairness_score_new:  0.08310238677205117
+Old structure score after fairness:  -68039.95791908294
+New structure score before fairness:  -68396.90968337825
+New structure score after fairness:  -68396.90968337825
+Delta structure score with fairness:  -356.9517642953142
+Delta structure score without fairness:  -356.9517642953142
+----Processing edge addition of:  X4 and X3 ----
+Old structure score before fairness:  -37972.404806490624
+fairness_score_baseline:  0.08144463152086423
+fairness_score_new:  0.08389752217125579
+Old structure score after fairness:  -37972.404806490624
+New structure score before fairness:  -38057.79616177801
+New structure score after fairness:  -38057.79616177801
+Delta structure score with fairness:  -85.39135528738552
+Delta structure score without fairness:  -85.39135528738552
+----Processing edge addition of:  A1 and M ----
+Old structure score before fairness:  -79851.71694365394
+fairness_score_baseline:  0.08144463152086423
+fairness_score_new:  0.0846832851812408
+Old structure score after fairness:  -79851.71694365394
+New structure score before fairness:  -79884.16720983811
+New structure score after fairness:  -79884.16720983811
+Delta structure score with fairness:  -32.45026618416887
+Delta structure score without fairness:  -32.45026618416887
+----Processing edge addition of:  A2 and X2 ----
+Old structure score before fairness:  -80020.58262462658
+fairness_score_baseline:  0.08144463152086423
+fairness_score_new:  0.08073115104686668
+Old structure score after fairness:  -80020.58262462658
+New structure score before fairness:  -80031.61106872439
+New structure score after fairness:  -80031.61106872439
+Delta structure score with fairness:  -11.028444097813917
+Delta structure score without fairness:  -11.028444097813917
+----Processing edge removal of:  A2 and M ----
+Old structure score before fairness:  -79851.71694365394
+fairness_score_baseline:  0.08144463152086423
+fairness_score_new:  0.1429555632130557
+Old structure score after fairness:  -79851.71694365394
+New structure score before fairness:  -98233.79059190527
+New structure score after fairness:  -98233.79059190527
+Delta structure score:  -18382.07364825133
+Delta structure score without fairness:  -18382.07364825133
+----Processing edge removal of:  A2 and X3 ----
+Old structure score before fairness:  -37972.404806490624
+fairness_score_baseline:  0.08144463152086423
+fairness_score_new:  0.2572234687983971
+Old structure score after fairness:  -37972.404806490624
+New structure score before fairness:  -54465.15078861143
+New structure score after fairness:  -54465.15078861143
+Delta structure score:  -16492.745982120803
+Delta structure score without fairness:  -16492.745982120803
+----Processing edge removal of:  M and X4 ----
+Old structure score before fairness:  -68039.95791908294
+fairness_score_baseline:  0.08144463152086423
+fairness_score_new:  0.09203001380569686
+Old structure score after fairness:  -68039.95791908294
+New structure score before fairness:  -147586.85075106812
+New structure score after fairness:  -147586.85075106812
+Delta structure score:  -79546.89283198518
+Delta structure score without fairness:  -79546.89283198518
+----Processing edge removal of:  X3 and Y ----
+Old structure score before fairness:  -32583.062387887698
+fairness_score_baseline:  0.08144463152086423
+fairness_score_new:  6.135120727757126e-05
+Old structure score after fairness:  -32583.062387887698
+New structure score before fairness:  -41691.754212912754
+New structure score after fairness:  -41691.754212912754
+Delta structure score:  -9108.691825025056
+Delta structure score without fairness:  -9108.691825025056
+----Processing edge removal of:  X2 and A1 ----
+Old structure score before fairness:  -16.93467287048403
+fairness_score_baseline:  0.08144463152086423
+fairness_score_new:  0.07655047163267104
+Old structure score after fairness:  -16.93467287048403
+New structure score before fairness:  -55457.386935748014
+New structure score after fairness:  -55457.386935748014
+Delta structure score:  -55440.45226287753
+Delta structure score without fairness:  -55440.45226287753
+----Processing edge removal of:  X2 and X1 ----
+Old structure score before fairness:  -26915.360924751123
+fairness_score_baseline:  0.08144463152086423
+fairness_score_new:  0.05183519247504231
+Old structure score after fairness:  -26915.360924751123
+New structure score before fairness:  -48851.8903120365
+New structure score after fairness:  -48851.8903120365
+Delta structure score:  -21936.529387285376
+Delta structure score without fairness:  -21936.529387285376
+----Processing edge removal of:  X2 and Y ----
+Old structure score before fairness:  -32583.062387887698
+fairness_score_baseline:  0.08144463152086423
+fairness_score_new:  0.15707932996573193
+Old structure score after fairness:  -32583.062387887698
+New structure score before fairness:  -37558.62476187361
+New structure score after fairness:  -37558.62476187361
+Delta structure score:  -4975.562373985911
+Delta structure score without fairness:  -4975.562373985911
+----Processing edge reversal of:  A2 and M ----
+fairness_score_baseline:  0.08144463152086423
+fairness_score_new:  0.08364778527405159
+Old structure score after fairness:  -135305.09611139353
+New structure score before fairness:  -135305.09611139353
+New structure score after fairness:  -135305.09611139353
+Delta structure score:  0.0
+Delta structure score without fairness:  0.0
+----Processing edge reversal of:  A2 and X3 ----
+fairness_score_baseline:  0.08144463152086423
+fairness_score_new:  0.09368148231549911
+Old structure score after fairness:  -93425.78397423022
+New structure score before fairness:  -93425.78397423022
+New structure score after fairness:  -93425.78397423022
+Delta structure score:  0.0
+Delta structure score without fairness:  0.0
+----Processing edge reversal of:  M and X4 ----
+fairness_score_baseline:  0.08144463152086423
+fairness_score_new:  0.08269949967587276
+Old structure score after fairness:  -147891.6748627369
+New structure score before fairness:  -147891.67486273684
+New structure score after fairness:  -147891.67486273684
+Delta structure score:  5.820766091346741e-11
+Delta structure score without fairness:  4.3655745685100555e-11
+----Processing edge reversal of:  X3 and Y ----
+fairness_score_baseline:  0.08144463152086423
+fairness_score_new:  0.017879504514948463
+Old structure score after fairness:  -70555.46719437832
+New structure score before fairness:  -73043.48479446901
+New structure score after fairness:  -73043.48479446901
+Delta structure score:  -2488.017600090694
+Delta structure score without fairness:  -2488.0176000906904
+----Processing edge reversal of:  X4 and Y ----
+fairness_score_baseline:  0.08144463152086423
+fairness_score_new:  0.09772627994040572
+Old structure score after fairness:  -100623.02030697063
+New structure score before fairness:  -103463.83794913889
+New structure score after fairness:  -103463.83794913889
+Delta structure score:  -2840.8176421682583
+Delta structure score without fairness:  -2840.8176421682547
+----Processing edge reversal of:  X2 and A1 ----
+fairness_score_baseline:  0.08144463152086423
+fairness_score_new:  0.07923499168776149
+Old structure score after fairness:  -80037.51729749706
+New structure score before fairness:  -80037.51729749706
+New structure score after fairness:  -80037.51729749706
+Delta structure score:  0.0
+Delta structure score without fairness:  -3.552713678800501e-14
+----Processing edge reversal of:  X2 and X1 ----
+fairness_score_baseline:  0.08144463152086423
+fairness_score_new:  0.08414275447939623
+Old structure score after fairness:  -106935.9435493777
+New structure score before fairness:  -106935.94354937771
+New structure score after fairness:  -106935.94354937771
+Delta structure score:  -1.4551915228366852e-11
+Delta structure score without fairness:  -1.0913936421275139e-11
+----Processing edge reversal of:  X1 and Y ----
+fairness_score_baseline:  0.08144463152086423
+fairness_score_new:  0.008149351183729725
+Old structure score after fairness:  -59498.42331263882
+New structure score before fairness:  -59595.32376616002
+New structure score after fairness:  -59595.32376616002
+Delta structure score:  -96.90045352120069
+Delta structure score without fairness:  -96.90045352120069

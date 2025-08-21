@@ -1,0 +1,21 @@
+strict digraph {
+Y;
+A1;
+A2;
+X1;
+X2;
+X3;
+X4;
+M;
+A1 -> Y;
+A1 -> X1;
+A1 -> X2;
+A2 -> Y;
+A2 -> X3;
+A2 -> M;
+X1 -> Y;
+X2 -> Y;
+X3 -> Y;
+X4 -> Y;
+M -> X4;
+}

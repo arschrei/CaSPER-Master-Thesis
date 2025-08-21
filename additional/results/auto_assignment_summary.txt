@@ -1,0 +1,80 @@
+When using this auto assignment function, the given data is used to automatically assign a causal mechanism to each node. Note that causal mechanisms can also be customized and assigned manually.
+The following types of causal mechanisms are considered for the automatic selection:
+
+If root node:
+An empirical distribution, i.e., the distribution is represented by randomly sampling from the provided data. This provides a flexible and non-parametric way to model the marginal distribution and is valid for all types of data modalities.
+
+If non-root node and the data is continuous:
+Additive Noise Models (ANM) of the form X_i = f(PA_i) + N_i, where PA_i are the parents of X_i and the unobserved noise N_i is assumed to be independent of PA_i.To select the best model for f, different regression models are evaluated and the model with the smallest mean squared error is selected.Note that minimizing the mean squared error here is equivalent to selecting the best choice of an ANM.
+
+If non-root node and the data is discrete:
+Discrete Additive Noise Models have almost the same definition as non-discrete ANMs, but come with an additional constraint for f to only return discrete values.
+Note that 'discrete' here refers to numerical values with an order. If the data is categorical, consider representing them as strings to ensure proper model selection.
+
+If non-root node and the data is categorical:
+A functional causal model based on a classifier, i.e., X_i = f(PA_i, N_i).
+Here, N_i follows a uniform distribution on [0, 1] and is used to randomly sample a class (category) using the conditional probability distribution produced by a classification model.Here, different model classes are evaluated using the (negative) F1 score and the best performing model class is selected.
+
+In total, 8 nodes were analyzed:
+
+--- Node: A1
+Node A1 is a root node. Therefore, assigning 'Empirical Distribution' to the node representing the marginal distribution.
+
+--- Node: A2
+Node A2 is a root node. Therefore, assigning 'Empirical Distribution' to the node representing the marginal distribution.
+
+--- Node: X1
+Node X1 is a non-root node with discrete data. Assigning 'Discrete AdditiveNoiseModel using LinearRegression' to the node.
+This represents the discrete causal relationship as X1 := f(A1) + N.
+For the model selection, the following models were evaluated on the mean squared error (MSE) metric:
+LinearRegression: 0.11981478308942177
+Pipeline(steps=[('polynomialfeatures', PolynomialFeatures(include_bias=False)),
+                ('linearregression', LinearRegression)]): 0.11981478308942177
+HistGradientBoostingRegressor: 0.11982501544431004
+
+--- Node: X2
+Node X2 is a non-root node with discrete data. Assigning 'Discrete AdditiveNoiseModel using Pipeline' to the node.
+This represents the discrete causal relationship as X2 := f(A1) + N.
+For the model selection, the following models were evaluated on the mean squared error (MSE) metric:
+Pipeline(steps=[('polynomialfeatures', PolynomialFeatures(include_bias=False)),
+                ('linearregression', LinearRegression)]): 0.4233318129442435
+LinearRegression: 0.4233318129442436
+HistGradientBoostingRegressor: 0.42333251971381197
+
+--- Node: X3
+Node X3 is a non-root node with discrete data. Assigning 'Discrete AdditiveNoiseModel using Pipeline' to the node.
+This represents the discrete causal relationship as X3 := f(A2) + N.
+For the model selection, the following models were evaluated on the mean squared error (MSE) metric:
+Pipeline(steps=[('polynomialfeatures', PolynomialFeatures(include_bias=False)),
+                ('linearregression', LinearRegression)]): 0.15126906177026153
+LinearRegression: 0.15126906177026156
+HistGradientBoostingRegressor: 0.1512719862384896
+
+--- Node: M
+Node M is a non-root node with discrete data. Assigning 'Discrete AdditiveNoiseModel using LinearRegression' to the node.
+This represents the discrete causal relationship as M := f(A2) + N.
+For the model selection, the following models were evaluated on the mean squared error (MSE) metric:
+LinearRegression: 0.45706065672741375
+Pipeline(steps=[('polynomialfeatures', PolynomialFeatures(include_bias=False)),
+                ('linearregression', LinearRegression)]): 0.45706065672741375
+HistGradientBoostingRegressor: 0.4570653747721078
+
+--- Node: X4
+Node X4 is a non-root node with discrete data. Assigning 'Discrete AdditiveNoiseModel using HistGradientBoostingRegressor' to the node.
+This represents the discrete causal relationship as X4 := f(M) + N.
+For the model selection, the following models were evaluated on the mean squared error (MSE) metric:
+HistGradientBoostingRegressor: 0.3925573798369346
+Pipeline(steps=[('polynomialfeatures', PolynomialFeatures(include_bias=False)),
+                ('linearregression', LinearRegression)]): 0.3928831440597714
+LinearRegression: 0.3981299710759091
+
+--- Node: Y
+Node Y is a non-root node with discrete data. Assigning 'Discrete AdditiveNoiseModel using HistGradientBoostingRegressor' to the node.
+This represents the discrete causal relationship as Y := f(A1,A2,X1,X2,X3,X4) + N.
+For the model selection, the following models were evaluated on the mean squared error (MSE) metric:
+HistGradientBoostingRegressor: 0.127097189621733
+LinearRegression: 0.1376713931408838
+
+===Note===
+Note, based on the selected auto assignment quality, the set of evaluated models changes.
+For more insights toward the quality of the fitted graphical causal model, consider using the evaluate_causal_model function after fitting the causal mechanisms.

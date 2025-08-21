@@ -1,0 +1,21 @@
+strict digraph {
+A1 [weight=None];
+A2 [weight=None];
+X1 [weight=None];
+X2 [weight=None];
+X3 [weight=None];
+X4 [weight=None];
+M [weight=None];
+Y [weight=None];
+A1 -> X1 [weight=None];
+A2 -> M [weight=None];
+A2 -> X4 [weight=None];
+A2 -> Y [weight=None];
+X1 -> Y [weight=None];
+X2 -> A1 [weight=None];
+X2 -> Y [weight=None];
+X3 -> A2 [weight=None];
+X3 -> Y [weight=None];
+M -> X4 [weight=None];
+M -> Y [weight=None];
+}
